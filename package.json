@@ -1,0 +1,43 @@
+{
+  "name": "feldman",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "playwright test",
+    "content:check": "node scripts/content.mjs --check",
+    "predev": "node scripts/prepare.mjs",
+    "prebuild": "node scripts/prepare.mjs",
+    "postbuild": "node scripts/routes.mjs",
+    "media": "node scripts/images.mjs",
+    "qa": "node scripts/qa.mjs pass2"
+  },
+  "dependencies": {
+    "@fontsource-variable/golos-text": "^6.0.0",
+    "@fontsource-variable/oswald": "^6.0.1",
+    "@fontsource/jetbrains-mono": "^6.0.1",
+    "framer-motion": "^15.0.3",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@ffmpeg-installer/ffmpeg": "^1.1.0",
+    "@playwright/test": "^1.66.1",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "image-size": "^2.4.0",
+    "parse5": "^8.1.1",
+    "prettier": "^3.10.3",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

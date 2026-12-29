@@ -1,0 +1,7416 @@
+{
+  "url": "https://f-p.su/podrobnee",
+  "sha256": "b7ff9c65ab1eb11b87c43c5e661f8511d405193cc0557c6dcd37224375555467",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "http-equiv": "Content-Type",
+      "content": "text/html; charset=utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1.0"
+    },
+    {
+      "name": "yandex-verification",
+      "content": "0855d2efa5402fb2"
+    },
+    {
+      "name": "description",
+      "content": "Бесплатная консультация 20 мин. - беслпатно. Онлайн-консультация с психологом. "
+    },
+    {
+      "property": "og:url",
+      "content": "https://f-p.su/podrobnee"
+    },
+    {
+      "property": "og:title",
+      "content": "Практический курс по психологии отношений"
+    },
+    {
+      "property": "og:description",
+      "content": "Бесплатная консультация 20 мин. - беслпатно. Онлайн-консультация с психологом. "
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "property": "og:image",
+      "content": "https://static.tildacdn.com/tild3236-3238-4561-a261-616132626339/__2022-12-06__131816.png"
+    },
+    {
+      "name": "format-detection",
+      "content": "telephone=no"
+    },
+    {
+      "http-equiv": "x-dns-prefetch-control",
+      "content": "on"
+    },
+    {
+      "name": "msapplication-TileColor",
+      "content": "#000000"
+    },
+    {
+      "name": "msapplication-TileImage",
+      "content": "https://static.tildacdn.com/tild3436-6139-4461-b233-353463353130/android-chrome-512x5.png"
+    },
+    {
+      "itemprop": "image",
+      "content": "https://static.tildacdn.com/tild6532-3765-4232-b033-343761386462/IMG_0020.JPG"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "document",
+      "type": "document",
+      "parts": [
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "title",
+          "element": "",
+          "text": "Практический курс по психологии отношений"
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "meta",
+          "element": "",
+          "attrs": {
+            "content": "Бесплатная консультация 20 мин. - беслпатно. Онлайн-консультация с психологом. "
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "meta",
+          "element": "",
+          "attrs": {
+            "content": "Практический курс по психологии отношений"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "meta",
+          "element": "",
+          "attrs": {
+            "content": "Бесплатная консультация 20 мин. - беслпатно. Онлайн-консультация с психологом. "
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://f-p.su/podrobnee"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://ws.tildacdn.com"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/tild3331-3038-4232-a537-616165343930/favicon.ico"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/tild3133-6336-4531-b133-396166623031/android-chrome-512x5.png"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/tild3133-6336-4531-b133-396166623031/android-chrome-512x5.png"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/tild3133-6336-4531-b133-396166623031/android-chrome-512x5.png"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/tild3133-6336-4531-b133-396166623031/android-chrome-512x5.png"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/css/tilda-grid-3.0.min.css"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/ws/project6603890/tilda-blocks-page54868549.min.css?t=1796790218"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://fonts.gstatic.com"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&subset=latin,cyrillic"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/css/tilda-animation-2.0.min.css"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/css/tilda-popup-1.1.min.css"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "noscript",
+          "element": "",
+          "text": "<link rel=\"stylesheet\" href=\"https://static.tildacdn.com/css/tilda-popup-1.1.min.css\" type=\"text/css\" media=\"all\" />"
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/css/tilda-menu-widgeticons-1.0.min.css"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/css/tilda-forms-1.0.min.css"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "html",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "noscript",
+          "element": "",
+          "text": "<div><img src=\"https://mc.yandex.ru/watch/92509948\" style=\"position:absolute; left:-9999px;\" alt=\"\" /></div>"
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": "  "
+        }
+      ],
+      "links": [],
+      "media": [
+        "0-android-chrome-512x5.png",
+        "1-android-chrome-512x5.png"
+      ],
+      "videos": []
+    },
+    {
+      "id": "rec798187258",
+      "type": "396",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671127831336",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671127831336",
+          "attrs": {
+            "aria-label": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "1671127831336",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671127831336",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669138745401",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669138745401",
+          "text": " "
+        },
+        {
+          "tag": "img",
+          "element": "1669138745401",
+          "attrs": {
+            "alt": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "1669138745401",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669138745401",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669138745418",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669138745418",
+          "text": " "
+        },
+        {
+          "tag": "img",
+          "element": "1669138745418",
+          "attrs": {
+            "alt": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "1669138745418",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669138745418",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669138745426",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1669138745426",
+          "attrs": {
+            "href": "https://wa.me/79090611611",
+            "aria-label": ""
+          }
+        },
+        {
+          "tag": "a",
+          "element": "1669138745426",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669138745426",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669138745438",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1669138745438",
+          "attrs": {
+            "href": "https://vb.me/letsChatOnViber",
+            "aria-label": ""
+          }
+        },
+        {
+          "tag": "a",
+          "element": "1669138745438",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669138745438",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669138745449",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1669138745449",
+          "attrs": {
+            "href": "https://t.me/FeldmanClinic",
+            "aria-label": ""
+          }
+        },
+        {
+          "tag": "a",
+          "element": "1669138745449",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669138745449",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669138745456",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669138745456",
+          "attrs": {
+            "aria-label": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "1669138745456",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669138745456",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669138745464",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669138745464",
+          "text": "Отношения - это одна из основных сфер жизни человека, отношения с родителями, партнёром, обществом. Удовлетворение данной сферой - залог счастливой жизни. Именно с проблемами данного характера осуществляется большая часть обращений за помощью к психологу и в данном курсе будут разобраны все основные запросы людей, основные проблемы в отношениях."
+        },
+        {
+          "tag": "div",
+          "element": "1669138745464",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669138745470",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669138745470",
+          "text": "Гарантия положительного результата и решения ваших проблем после прохождения курса. "
+        },
+        {
+          "tag": "br",
+          "element": "1669138745470",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "1669138745470",
+          "text": " "
+        },
+        {
+          "tag": "br",
+          "element": "1669138745470",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "1669138745470",
+          "text": "Если ты хочешь построить счастливые и гармоничные отношения, разобраться в себе и просто стать лучше, то этот курс точно для Вас !"
+        },
+        {
+          "tag": "div",
+          "element": "1669138745470",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1673010599892",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1673010599892",
+          "text": " "
+        },
+        {
+          "tag": "img",
+          "element": "1673010599892",
+          "attrs": {
+            "alt": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "1673010599892",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1673010599892",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669138745393",
+          "text": " "
+        },
+        {
+          "tag": "h1",
+          "element": "1669138745393",
+          "text": "Первый практический курс по психологии отношений"
+        },
+        {
+          "tag": "div",
+          "element": "1669138745393",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1675252326510",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1675252326510",
+          "text": " "
+        },
+        {
+          "tag": "img",
+          "element": "1675252326510",
+          "attrs": {
+            "alt": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "1675252326510",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1675252326510",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [
+        "https://wa.me/79090611611",
+        "https://vb.me/letsChatOnViber",
+        "https://t.me/FeldmanClinic"
+      ],
+      "media": [
+        "21-photo.jpg"
+      ],
+      "videos": []
+    },
+    {
+      "id": "rec800316348",
+      "type": "215",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [],
+      "media": [],
+      "videos": []
+    },
+    {
+      "id": "rec798187259",
+      "type": "396",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139149128",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139149128",
+          "attrs": {
+            "aria-label": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "1669139149128",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139149128",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139149141",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1669139149141",
+          "attrs": {
+            "href": "#popup:infoblock1"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "1669139149141",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139149141",
+          "text": " "
+        },
+        {
+          "tag": "span",
+          "element": "1669139149141",
+          "text": "1 Блок"
+        },
+        {
+          "tag": "div",
+          "element": "1669139149141",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1669139149141",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1669139149141",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139149141",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139149150",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1669139149150",
+          "attrs": {
+            "href": "#popup:infoblock3"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "1669139149150",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139149150",
+          "text": " "
+        },
+        {
+          "tag": "span",
+          "element": "1669139149150",
+          "text": "3 Блок"
+        },
+        {
+          "tag": "div",
+          "element": "1669139149150",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1669139149150",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1669139149150",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139149150",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139149158",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1669139149158",
+          "attrs": {
+            "href": "#popup:infoblock2"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "1669139149158",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139149158",
+          "text": " "
+        },
+        {
+          "tag": "span",
+          "element": "1669139149158",
+          "text": "2 Блок"
+        },
+        {
+          "tag": "div",
+          "element": "1669139149158",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1669139149158",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1669139149158",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139149158",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [
+        "#popup:infoblock1",
+        "#popup:infoblock3",
+        "#popup:infoblock2"
+      ],
+      "media": [],
+      "videos": []
+    },
+    {
+      "id": "rec798187260",
+      "type": "396",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139364259",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "1669139364259",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "1669139364259",
+          "text": "Первый курс по психологии, который базируется на конкретных практических рекомендациях, выстраиванию правильных моделей поведения и комплексной работе с вашим мышлением"
+        },
+        {
+          "tag": "li",
+          "element": "1669139364259",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "1669139364259",
+          "text": "Все знания данные в курсе, многократно проверены на практике, в ходе психотерапии и всегда, без исключения помогают людям"
+        },
+        {
+          "tag": "li",
+          "element": "1669139364259",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "1669139364259",
+          "text": "По мимо практики, материалы курса включают в себя основную теоретическую выборку из научных трудов и учений по психологии, только самая ценная теоретическая информация"
+        },
+        {
+          "tag": "li",
+          "element": "1669139364259",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "1669139364259",
+          "text": "В ходе прохождения курса, индивидуальное сопровождение автором курса и кураторами (практикующими, дипломированными психологами)"
+        },
+        {
+          "tag": "li",
+          "element": "1669139364259",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "1669139364259",
+          "text": "3 масштабных блока по психологии отношений"
+        },
+        {
+          "tag": "li",
+          "element": "1669139364259",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "1669139364259",
+          "text": "21 полноценный видео-урок, каждый из которых по своей информативности равен нескольким консультациям с психологом"
+        },
+        {
+          "tag": "li",
+          "element": "1669139364259",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "1669139364259",
+          "text": "Дополнительные, бонусные вебинары, чек-листы и мастер классы по сопутствующим, не менее актуальным темам, всем участникам программы"
+        },
+        {
+          "tag": "li",
+          "element": "1669139364259",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "1669139364259",
+          "text": "Бессрочный доступ к материалам курса"
+        },
+        {
+          "tag": "div",
+          "element": "1669139364259",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [],
+      "media": [],
+      "videos": []
+    },
+    {
+      "id": "rec2096211201",
+      "type": "396",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543207",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543207",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543207",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543220",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543220",
+          "text": " "
+        },
+        {
+          "tag": "img",
+          "element": "1669139543220",
+          "attrs": {
+            "alt": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "1669139543220",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543220",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543229",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543229",
+          "text": "1 Блок"
+        },
+        {
+          "tag": "div",
+          "element": "1669139543229",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543236",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1669139543236",
+          "attrs": {
+            "href": "#popup:myform"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "1669139543236",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543236",
+          "text": " "
+        },
+        {
+          "tag": "span",
+          "element": "1669139543236",
+          "text": "Купить "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543236",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1669139543236",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1669139543236",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543236",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543241",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543241",
+          "text": "16.500 руб"
+        },
+        {
+          "tag": "div",
+          "element": "1669139543241",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543246",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543246",
+          "text": "+ 1 личная консультация"
+        },
+        {
+          "tag": "div",
+          "element": "1669139543246",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543251",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543251",
+          "attrs": {
+            "aria-label": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "1669139543251",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543251",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543329",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543329",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543329",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543335",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543335",
+          "text": "3 Блока"
+        },
+        {
+          "tag": "div",
+          "element": "1669139543335",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543338",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543338",
+          "text": "+ 3 личные консультации"
+        },
+        {
+          "tag": "div",
+          "element": "1669139543338",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543345",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543345",
+          "text": "35.500 руб"
+        },
+        {
+          "tag": "div",
+          "element": "1669139543345",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543349",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543349",
+          "text": "45.000 руб"
+        },
+        {
+          "tag": "div",
+          "element": "1669139543349",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543352",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543352",
+          "text": " "
+        },
+        {
+          "tag": "img",
+          "element": "1669139543352",
+          "attrs": {
+            "alt": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "1669139543352",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543352",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543357",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543357",
+          "attrs": {
+            "aria-label": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "1669139543357",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543357",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1673012832240",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1673012832240",
+          "text": " "
+        },
+        {
+          "tag": "img",
+          "element": "1673012832240",
+          "attrs": {
+            "alt": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "1673012832240",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1673012832240",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543340",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1669139543340",
+          "attrs": {
+            "href": "#popup:myform"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "1669139543340",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543340",
+          "text": " "
+        },
+        {
+          "tag": "span",
+          "element": "1669139543340",
+          "text": "Купить"
+        },
+        {
+          "tag": "div",
+          "element": "1669139543340",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1669139543340",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1669139543340",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543340",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543275",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543275",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543275",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543281",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543281",
+          "text": " "
+        },
+        {
+          "tag": "img",
+          "element": "1669139543281",
+          "attrs": {
+            "alt": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "1669139543281",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543281",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543284",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543284",
+          "text": "2 Блока"
+        },
+        {
+          "tag": "div",
+          "element": "1669139543284",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543287",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543287",
+          "text": "+ 2 личные консультация"
+        },
+        {
+          "tag": "div",
+          "element": "1669139543287",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543290",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1669139543290",
+          "attrs": {
+            "href": "#popup:myform"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "1669139543290",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543290",
+          "text": " "
+        },
+        {
+          "tag": "span",
+          "element": "1669139543290",
+          "text": "Купить "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543290",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1669139543290",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1669139543290",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543290",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543294",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543294",
+          "text": "28.000 руб"
+        },
+        {
+          "tag": "div",
+          "element": "1669139543294",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543297",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543297",
+          "text": "30.000 руб"
+        },
+        {
+          "tag": "div",
+          "element": "1669139543297",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543301",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543301",
+          "text": " "
+        },
+        {
+          "tag": "img",
+          "element": "1669139543301",
+          "attrs": {
+            "alt": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "1669139543301",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543301",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543306",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543306",
+          "attrs": {
+            "aria-label": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "1669139543306",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1669139543306",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [
+        "#popup:myform",
+        "#popup:myform",
+        "#popup:myform"
+      ],
+      "media": [],
+      "videos": []
+    },
+    {
+      "id": "rec798187262",
+      "type": "390",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "attrs": {
+            "data-tooltip-hook": "#popup:infoblock1",
+            "aria-label": " 1 Блок "
+          }
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "attrs": {
+            "aria-label": "Закрыть диалоговое окно"
+          }
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "g",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "g",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "g",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "1 Блок"
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "p",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "strong",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "strong",
+          "element": "",
+          "text": "В этом блоке мы разберем:"
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": "Детско-родительские отношения - Влияние отношений с родителями, воспитания и самого образа, модели семьи на становление будущих, собственных отношений. Влияние родителей на выбор партнёра. Детские травмы, которые человек переносит и воспроизводит во взрослой жизни . Как научится их отслеживать и контролировать, не повторяя ошибок родителей, не копируя (зачастую бессознательно) негативные аспекты семьи в которой воспитывался. Как наладить отношения с родителями."
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": "Не здоровые (абьюзивные отношения) - Признаки того, что вы находитесь в отношениях с абьюзером, почему человек в них попадает и выбирает для себя именно таких партнеров, как из них выйти, обязательная проработка данного травмирующего опыта, после расставания, чтобы было легче их отпустить и не проецировать этот опыт на следующие отношения и выбор спутника, а также способы изменить такие отношения, повлиять на абьюзера, построение правильной модели поведения с ним. Как отследить не являетесь ли вы абьюзером, садистом в отношениях. И какое бессознательное удовольствие получает жертва и садист в таких отношения, почему и продолжает в них находится."
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": "Расставания - Разбор не правильного отношения к расставаниям, когда действительно нужно расставаться, как «правильно» расставаться и легче пережить разрыв отношений, почему люди тяжело воспринимают расставания, работа с личностью."
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": "Ревность - Навязчивые мысли, паранойя, откуда происходит ревность, бессознательные причины безосновательной ревности, как справиться с ревностью, техники самоконтроля и отслеживания так называемого брела-ревности, как перестать ревновать, продуктивная и оправданная ревность (когда стоит выводить на неё партнёра) и деструктивная, разрушающая отношения."
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": "Деструктивные эмоции - обиды и агрессия_ Как научится контролировать свои эмоции, почему они в действительности могут возникать, их бессознательные предпосылки, почему, зачастую не партнёр виноват, что вы злитесь и обижаетесь, а вы сами, работа со структурой личности. Прощение обид и избавление от чувства вины, работа с деструктивными чувствами."
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": "Эгоизм - Отношения с эгоцентриком и нарциссом, наблюдение в себе данных триггеров, как преодолеть эгоизм в себе и убрать эгоизм партнёра, почему в отношениях начинает преобладать эгоизм, разрушающий их."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "p",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "p",
+          "element": "",
+          "text": "Бонус урок - Мудрость в умении уступать и правильно просить желаемое."
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [],
+      "media": [],
+      "videos": []
+    },
+    {
+      "id": "rec798187263",
+      "type": "390",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "attrs": {
+            "data-tooltip-hook": "#popup:infoblock2",
+            "aria-label": " 2 Блок "
+          }
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "attrs": {
+            "aria-label": "Закрыть диалоговое окно"
+          }
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "g",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "g",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "g",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "2 Блок"
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "strong",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "strong",
+          "element": "",
+          "text": "В этом блоке мы разберем:"
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": "С чего начинаются отношения - Начало знакомства и первые свидания, что важно проговаривать в самом начале отношений и чего делать не следует. Правило трёх свиданий, как их правильно устроить и как это работает."
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": "Как понять - «твой» человек или нет - Как проверить, подходит тебе партнёр в долгосрочной перспективе или это несерьезная связь, у которой нет совместного будущего или оно сомнительно, и принесёт негативные переживания. Как правильно выстраивать и отстаивать свои границы и не нарушать чужие."
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": "Мужчина и девушка - что нужно каждому из них - Психология различия полов."
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": "Языки любви и модели отношений - Какими бывают отношения, какие подходят именно вам, находитесь ли вы в тех отношениях, которые вам действительно нужны, в которых вы и ваша жизнь будут лучше."
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": "Природа влечений и правда ли, что противоположности притягиваются - Механизмы притяжения людей, почему зачастую сходятся абсолютно полярные друг другу люди."
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": "Модель идеальных отношений - Основные правила построения здоровых отношений, критерии выбора спутника и главные опорные моменты вашего взаимодействия."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "p",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "p",
+          "element": "",
+          "text": "Бонус урок - Как влюбить в себя человека, действенная модель поведения для того, чтобы расположить потенциальный объект, вызывать повышенный интерес к себе. Техники и лайфхаки поведения."
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [],
+      "media": [],
+      "videos": []
+    },
+    {
+      "id": "rec798187264",
+      "type": "390",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "attrs": {
+            "data-tooltip-hook": "#popup:infoblock3",
+            "aria-label": " 3 Блок "
+          }
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "attrs": {
+            "aria-label": "Закрыть диалоговое окно"
+          }
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "g",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "g",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "g",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "3 Блок"
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "strong",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "strong",
+          "element": "",
+          "text": "В этом блоке мы разберем:"
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": "Основные ошибки в отношениях - Какие ошибки разрушают отношения, почему они совершаются и как их не допустить."
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": "Как не потерять себя в отношениях - Почему важно «не растворятся» в отношениях и партнере, на что нужно обращать внимание, в вашей собственной жизни (вне партнёра) вступая и находясь в отношениях, чтобы лишить себя негативных переживаний и чтобы они не стали помехой самим отношениям, каким нужно быть в отношениях, чтобы чувствовать себя удовлетворено и сохранять, поддерживать интерес партнёра. "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": "Поведение в ссорах и конфликтах - Как правильно выяснять отношения, решать проблемы и недопонимания, выходить из конфликтов без вреда для отношений, а напротив с положительными изменениями и правильными выводами, работа над собой, необходимая модель поведения. "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": "Как сохранять положительные эмоции в долгих отношениях - Почему пропадают эмоции и главное желание их совместного получения, почему пары начинают отдаляться друг от друга и как этого не допустить, как вновь вдохнуть в отношения те чувства, которые были вначале."
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": "Измены и реанимация отношений - Почему люди изменяют, люди с патологической потребностью в новых связях, для чего они это делают. Как вернуть партнёра и понять, нужно ли это делать."
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": "Как поддерживать сексуальное влечение - Разбор того, как устроена и работает энергия либидо (психоанализ), почему пропадает сексуальное желание, техники, как вновь пробудить влечение и интерес, собственный и у партнёра. "
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "p",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "p",
+          "element": "",
+          "text": "Бонус урок - Идеальное - Я. Каким нужно быть вне отношений, чтобы привлекать партнеров."
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [],
+      "media": [],
+      "videos": []
+    },
+    {
+      "id": "rec798187265",
+      "type": "390",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "attrs": {
+            "data-tooltip-hook": "#popup:infoblockDaria",
+            "aria-label": "Дарья"
+          }
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "attrs": {
+            "aria-label": "Закрыть диалоговое окно"
+          }
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "g",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "g",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "g",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "Дарья"
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "Я была готова к долговременной терапии, но оказалось достаточно пройти курс Павла. Все встало на свои места. Я смогла разобраться в сложившейся ситуации, а, главное- Павел подарил мне уверенность-я не одна и все решаемо! Он очень точно чувствует человеческую душу и этот курс- это искусство. Могу сказать, что моя жизнь сильно изменилась после курса. Возникло много инсайдов, новых открытий. После принятия некоторых важных решений просто кайфую от жизни! Павлу огромное спасибо!"
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [],
+      "media": [],
+      "videos": []
+    },
+    {
+      "id": "rec798187266",
+      "type": "390",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "attrs": {
+            "data-tooltip-hook": "#popup:infoblockAnton",
+            "aria-label": " А нтон"
+          }
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "attrs": {
+            "aria-label": "Закрыть диалоговое окно"
+          }
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "g",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "g",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "g",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "span",
+          "element": "",
+          "text": "А"
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "нтон"
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "Заметил преимущественно женские отзывы и решил дать мужской взгляд на этот курс. Я уверен, что Павел, как психолог и это курс будет абсолютно точно полезен мужчинам. Все парни имеют конкретную цель, и в итоге, пройдя курс, они 100% получат конкретный результат. Я могу сказать что произошло со мной. Я хотел познакомиться с девушкой для серьезных отношений и понял, почему до этого все связи были поверхностными и не давали необходимых эмоций. Спасибо Павлу за такой курс! В дальнейшем планирую быть на связи с этим психологом. Получил такие нужные ответы на свои вопросы."
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [],
+      "media": [],
+      "videos": []
+    },
+    {
+      "id": "rec800319576",
+      "type": "215",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [],
+      "media": [],
+      "videos": []
+    },
+    {
+      "id": "rec798187267",
+      "type": "396",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670418915992",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670418915992",
+          "text": " "
+        },
+        {
+          "tag": "img",
+          "element": "1670418915992",
+          "attrs": {
+            "alt": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "1670418915992",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670418915992",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670418915996",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670418915996",
+          "text": " "
+        },
+        {
+          "tag": "img",
+          "element": "1670418915996",
+          "attrs": {
+            "alt": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "1670418915996",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670418915996",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670418915986",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670418915986",
+          "text": "Отзывы"
+        },
+        {
+          "tag": "div",
+          "element": "1670418915986",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [],
+      "media": [],
+      "videos": []
+    },
+    {
+      "id": "rec798187268",
+      "type": "396",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758724",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758724",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758724",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758740",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758740",
+          "text": "Дарья"
+        },
+        {
+          "tag": "div",
+          "element": "1670500758740",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758748",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758748",
+          "text": "Я была готова к долговременной терапии, но оказалось достаточно пройти курс Павла. Все встало на свои места. Я смогла разобраться в сложившейся ситуации, а, главное- Павел подарил мне уверенность-я не одна и все решаемо! Он очень точно чувствует человеческую душу и этот курс- это искусство. Могу сказать, что моя жизнь сильно изменилась после курса. "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758748",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758758",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1670500758758",
+          "attrs": {
+            "href": "#popup:infoblockDaria"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "1670500758758",
+          "text": "Читать отзыв полностью"
+        },
+        {
+          "tag": "div",
+          "element": "1670500758758",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758765",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758765",
+          "text": " "
+        },
+        {
+          "tag": "img",
+          "element": "1670500758765",
+          "attrs": {
+            "alt": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "1670500758765",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758765",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758813",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758813",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758813",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758819",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758819",
+          "text": "Ирина"
+        },
+        {
+          "tag": "div",
+          "element": "1670500758819",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758826",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758826",
+          "text": "Я хочу выразить огромную благодарность Павлу за этот курс, не знаю, опыт это или фундаментальные знания, скорее всего и то и другое. Но точно могу сказать, что это просто кладезь информации о том, что нужно нам знать для построения длительных и надежных отношений. Я в восторге!"
+        },
+        {
+          "tag": "div",
+          "element": "1670500758826",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758851",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758851",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758851",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758857",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758857",
+          "text": "Антон"
+        },
+        {
+          "tag": "div",
+          "element": "1670500758857",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758863",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758863",
+          "text": "Заметил преимущественно женские отзывы и решил дать мужской взгляд на этот курс. Я уверен, что Павел, как психолог и это курс будет абсолютно точно полезен мужчинам. Все парни имеют конкретную цель, и в итоге, пройдя курс, они 100% получат конкретный результат. Я могу сказать что произошло со мной. "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758863",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758868",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1670500758868",
+          "attrs": {
+            "href": "#popup:infoblockAnton"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "1670500758868",
+          "text": "Читать отзыв полностью"
+        },
+        {
+          "tag": "div",
+          "element": "1670500758868",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758873",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758873",
+          "text": " "
+        },
+        {
+          "tag": "img",
+          "element": "1670500758873",
+          "attrs": {
+            "alt": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "1670500758873",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1670500758873",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671473649486",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671473649486",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671473649486",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671473649494",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671473649494",
+          "text": "Елена"
+        },
+        {
+          "tag": "div",
+          "element": "1671473649494",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671473649498",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671473649498",
+          "text": "Долгое время хотела разобраться с проблемами, которые мешают спокойно жить наконец-то решилась, и нашла курс Павла Константиновича. Отношения с мужем изменились в лучшую сторону, как только я поняла, что нужно привнести в отношения и как скорректировать свою модель поведения, все стало настолько понятно. Хочу выразить огромную благодарность и дальше продолжать работу с Павлом!"
+        },
+        {
+          "tag": "div",
+          "element": "1671473649498",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671474533309",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671474533309",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671474533309",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671473705024",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671473705024",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671473705024",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671473705033",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671473705033",
+          "text": "Екатерина"
+        },
+        {
+          "tag": "div",
+          "element": "1671473705033",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671473705037",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671473705037",
+          "text": "Я прошла первый блок курса и не задумываясь приобрела оставшиеся два! Во время курса разобрала очень много моментов, которые меня беспокоили и удивилась, насколько все было на поверхности, но поняла я это только, пройдя курс! Это было лучшее вложение в себя!"
+        },
+        {
+          "tag": "div",
+          "element": "1671473705037",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671473966469",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671473966469",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671473966469",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671473966479",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671473966479",
+          "text": "Гульназ"
+        },
+        {
+          "tag": "div",
+          "element": "1671473966479",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671473966483",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671473966483",
+          "text": "Я буду продолжать общение с Павлом. Прошла курс и мой первый запрос уже решён, но всегда есть что обсудить и переработать в себе. Павел, спасибо большое за курс!"
+        },
+        {
+          "tag": "br",
+          "element": "1671473966483",
+          "attrs": {}
+        },
+        {
+          "tag": "br",
+          "element": "1671473966483",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "1671473966483",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [
+        "#popup:infoblockDaria",
+        "#popup:infoblockAnton"
+      ],
+      "media": [],
+      "videos": []
+    },
+    {
+      "id": "rec798187269",
+      "type": "131",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [],
+      "media": [],
+      "videos": []
+    },
+    {
+      "id": "rec798187270",
+      "type": "396",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671129117166",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671129117166",
+          "attrs": {
+            "aria-label": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "1671129117166",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1671129117166",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [],
+      "media": [],
+      "videos": []
+    },
+    {
+      "id": "rec2096010171",
+      "type": "981",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "Главная "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/#konsult"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "Консультации "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/#obomne"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "Обо мне "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/#cours_e"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "Курсы "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/#articles"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "Статьи"
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/#rec1874899641"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "Проверенный профессиональный профиль"
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/corporate_clients"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "Корпоративным клиентам"
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/privacy"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "Политика обработки персональных данных "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/agreement"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "Согласие на обработку персональных данных"
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/terms"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "Пользовательское соглашение "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [
+        "/",
+        "/#konsult",
+        "/#obomne",
+        "/#cours_e",
+        "/#articles",
+        "/#rec1874899641",
+        "/corporate_clients",
+        "/privacy",
+        "/agreement",
+        "/terms"
+      ],
+      "media": [],
+      "videos": []
+    },
+    {
+      "id": "rec798187272",
+      "type": "890",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "attrs": {
+            "aria-label": "Вернуться к началу страницы"
+          }
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [],
+      "media": [],
+      "videos": []
+    },
+    {
+      "id": "rec2096217521",
+      "type": "450",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "attrs": {
+            "aria-label": "Навигационное меню"
+          }
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "attrs": {
+            "data-tooltip-hook": "#menuopen"
+          }
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "attrs": {
+            "aria-label": "Close menu"
+          }
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "nav",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "\nГлавная\n"
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "#rec798187260"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "\nБлоки курсов\n"
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/#konsult"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "\nКонсультации\n"
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/#obomne"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "\nОбо мне\n"
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/#articles"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "\nСтатьи\n"
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/#otzivi"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "\nОтзывы\n"
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "#rec798187268"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "\nОтзывы о курсах\n"
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/#rec1874899641"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "\nПроверенный профессиональный профиль\n"
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "https://f-p.su/corporate_clients"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "\nКорпоративным клиентам\n"
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "nav",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "attrs": {
+            "aria-label": "Соц. сети"
+          }
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "https://t.me/FeldmanClinic",
+            "aria-label": "telegram"
+          }
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "https://wa.me/79090611611",
+            "aria-label": "whatsapp"
+          }
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "tel:+7 909 061 1611",
+            "aria-label": "Телефон",
+            "title": "Телефон"
+          }
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "#con_sult"
+          }
+        },
+        {
+          "tag": "span",
+          "element": "",
+          "text": "Заказать консультацию "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/cours_e"
+          }
+        },
+        {
+          "tag": "span",
+          "element": "",
+          "text": "Пройти обучающую программу"
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [
+        "/",
+        "#rec798187260",
+        "/#konsult",
+        "/#obomne",
+        "/#articles",
+        "/#otzivi",
+        "#rec798187268",
+        "/#rec1874899641",
+        "https://f-p.su/corporate_clients",
+        "https://t.me/FeldmanClinic",
+        "https://wa.me/79090611611",
+        "tel:+7 909 061 1611",
+        "#con_sult",
+        "/cours_e"
+      ],
+      "media": [],
+      "videos": []
+    },
+    {
+      "id": "rec2096218031",
+      "type": "450",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "attrs": {
+            "aria-label": "Навигационное меню"
+          }
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "attrs": {
+            "data-tooltip-hook": "#menuopen"
+          }
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "attrs": {
+            "aria-label": "Close menu"
+          }
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "nav",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "\nГлавная\n"
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "#rec798187260"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "\nБлоки курсов\n"
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/#konsult"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "\nКонсультации\n"
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/#obomne"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "\nОбо мне\n"
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/#articles"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "\nСтатьи\n"
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/#otzivi"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "\nОтзывы\n"
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "#rec798187268"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "\nОтзывы о курсах\n"
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/#rec1874899641"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "\nПроверенный профессиональный профиль\n"
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "https://f-p.su/corporate_clients"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "\nКорпоративным клиентам\n"
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "nav",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "attrs": {
+            "aria-label": "Соц. сети"
+          }
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "https://t.me/FeldmanClinic",
+            "aria-label": "telegram"
+          }
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "https://wa.me/79090611611",
+            "aria-label": "whatsapp"
+          }
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "tel:+7 909 061 1611",
+            "aria-label": "Телефон",
+            "title": "Телефон"
+          }
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "#con_sult"
+          }
+        },
+        {
+          "tag": "span",
+          "element": "",
+          "text": "Заказать консультацию "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/cours_e"
+          }
+        },
+        {
+          "tag": "span",
+          "element": "",
+          "text": "Пройти обучающую программу"
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [
+        "/",
+        "#rec798187260",
+        "/#konsult",
+        "/#obomne",
+        "/#articles",
+        "/#otzivi",
+        "#rec798187268",
+        "/#rec1874899641",
+        "https://f-p.su/corporate_clients",
+        "https://t.me/FeldmanClinic",
+        "https://wa.me/79090611611",
+        "tel:+7 909 061 1611",
+        "#con_sult",
+        "/cours_e"
+      ],
+      "media": [],
+      "videos": []
+    },
+    {
+      "id": "rec798187274",
+      "type": "270",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [],
+      "media": [],
+      "videos": []
+    },
+    {
+      "id": "rec2096276201",
+      "type": "702",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "attrs": {
+            "data-tooltip-hook": "#popup:myform",
+            "aria-label": " "
+          }
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "attrs": {
+            "aria-label": "Закрыть диалоговое окно"
+          }
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "g",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "g",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "g",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "svg",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "form",
+          "element": "",
+          "attrs": {
+            "data-success-url": "/spasibo"
+          }
+        },
+        {
+          "tag": "form",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "form",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "input",
+          "element": "",
+          "attrs": {
+            "value": "5 консультаций"
+          }
+        },
+        {
+          "tag": "form",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "form",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "attrs": {
+            "data-success-message": "<span style=\"color: rgb(0, 0, 0);\">Спасибо! Ваша заявка была успешно отправлена. Я свяжусь с вами в ближайшее время, чтобы обсудить дальнейшее продвижение вашего здоровья и хорошего самочувствия.</span>"
+          }
+        },
+        {
+          "tag": "span",
+          "element": "",
+          "text": "Спасибо! Ваша заявка была успешно отправлена. Я свяжусь с вами в ближайшее время, чтобы обсудить дальнейшее продвижение вашего здоровья и хорошего самочувствия."
+        },
+        {
+          "tag": "form",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "attrs": {
+            "data-field-name": "Name"
+          }
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "label",
+          "element": "",
+          "text": "Ваше имя "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "input",
+          "element": "",
+          "attrs": {
+            "value": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "attrs": {
+            "data-field-name": "Возраст"
+          }
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "label",
+          "element": "",
+          "text": "Возраст "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "input",
+          "element": "",
+          "attrs": {
+            "name": "Возраст",
+            "value": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "attrs": {
+            "data-field-name": "Phone"
+          }
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "label",
+          "element": "",
+          "text": "Ваш номер телефона"
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "input",
+          "element": "",
+          "attrs": {
+            "value": "",
+            "placeholder": "+1(000)000-0000"
+          }
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "attrs": {
+            "data-field-name": "Radio"
+          }
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "Мессенджер по которому с вами можно связаться "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "label",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "input",
+          "element": "",
+          "attrs": {
+            "value": "Telegram"
+          }
+        },
+        {
+          "tag": "label",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "label",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "span",
+          "element": "",
+          "text": "Telegram"
+        },
+        {
+          "tag": "label",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "label",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "input",
+          "element": "",
+          "attrs": {
+            "value": "WhatsApp"
+          }
+        },
+        {
+          "tag": "label",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "label",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "span",
+          "element": "",
+          "text": "WhatsApp"
+        },
+        {
+          "tag": "label",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "label",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "input",
+          "element": "",
+          "attrs": {
+            "value": "Viber"
+          }
+        },
+        {
+          "tag": "label",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "label",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "span",
+          "element": "",
+          "text": "Viber"
+        },
+        {
+          "tag": "label",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "attrs": {
+            "data-field-name": "Краткое описание проблемы"
+          }
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "label",
+          "element": "",
+          "text": "Краткое описание проблемы "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "textarea",
+          "element": "",
+          "attrs": {
+            "name": "Краткое описание проблемы"
+          }
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "attrs": {
+            "data-field-name": "Checkbox"
+          }
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "label",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "input",
+          "element": "",
+          "attrs": {
+            "value": "yes"
+          }
+        },
+        {
+          "tag": "label",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "label",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "span",
+          "element": "",
+          "text": "Я даю "
+        },
+        {
+          "tag": "strong",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/agreement"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "согласие на обработку персональных данных"
+        },
+        {
+          "tag": "span",
+          "element": "",
+          "text": ", соглашаюсь с "
+        },
+        {
+          "tag": "strong",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/privacy"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "политикой конфиденциальности"
+        },
+        {
+          "tag": "span",
+          "element": "",
+          "text": " и "
+        },
+        {
+          "tag": "strong",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/terms"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "пользовательским соглашением"
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "attrs": {
+            "aria-label": "Ошибки при заполнении формы"
+          }
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "span",
+          "element": "",
+          "text": "Отправить "
+        },
+        {
+          "tag": "button",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "form",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "attrs": {
+            "aria-label": "Ошибки при заполнении формы"
+          }
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "li",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "ul",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "form",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [
+        "/spasibo",
+        "/agreement",
+        "/privacy",
+        "/terms"
+      ],
+      "media": [],
+      "videos": []
+    },
+    {
+      "id": "rec2096593131",
+      "type": "886",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "Сайт использует cookie-файлы, чтобы сделать ваше пребывание на нем максимально удобным. К cайту подключен сервис веб-аналитики Яндекс. Метрика, использующий cookie-файлы. Оставаясь на сайте, вы даёте свое согласие на обработку персональных данных в порядке, указанном в "
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "attrs": {
+            "href": "/privacy"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "",
+          "text": "Политике обработки персональных данных"
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "."
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "span",
+          "element": "",
+          "text": "OK"
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [
+        "/privacy"
+      ],
+      "media": [],
+      "videos": []
+    },
+    {
+      "id": "rec830084424",
+      "type": "674",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [],
+      "media": [
+        "14-IMG_0020.JPG"
+      ],
+      "videos": []
+    }
+  ]
+}

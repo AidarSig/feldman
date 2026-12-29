@@ -1,0 +1,952 @@
+{
+  "url": "https://f-p.su/terms",
+  "sha256": "2dc14f91d53db5d9657922a03807c31849889bdd2294d64a6283fbcdaccb33a1",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "http-equiv": "Content-Type",
+      "content": "text/html; charset=utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1.0"
+    },
+    {
+      "name": "yandex-verification",
+      "content": "0855d2efa5402fb2"
+    },
+    {
+      "property": "og:url",
+      "content": "https://f-p.su/terms"
+    },
+    {
+      "property": "og:title",
+      "content": "Пользовательское соглашение"
+    },
+    {
+      "property": "og:description",
+      "content": ""
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "name": "format-detection",
+      "content": "telephone=no"
+    },
+    {
+      "http-equiv": "x-dns-prefetch-control",
+      "content": "on"
+    },
+    {
+      "name": "msapplication-TileColor",
+      "content": "#000000"
+    },
+    {
+      "name": "msapplication-TileImage",
+      "content": "https://static.tildacdn.com/tild3436-6139-4461-b233-353463353130/android-chrome-512x5.png"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "document",
+      "type": "document",
+      "parts": [
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "title",
+          "element": "",
+          "text": "Пользовательское соглашение"
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "meta",
+          "element": "",
+          "attrs": {
+            "content": "Пользовательское соглашение"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://f-p.su/terms"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://ws.tildacdn.com"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/tild3331-3038-4232-a537-616165343930/favicon.ico"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/tild3133-6336-4531-b133-396166623031/android-chrome-512x5.png"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/tild3133-6336-4531-b133-396166623031/android-chrome-512x5.png"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/tild3133-6336-4531-b133-396166623031/android-chrome-512x5.png"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/tild3133-6336-4531-b133-396166623031/android-chrome-512x5.png"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/css/tilda-grid-3.0.min.css"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/ws/project6603890/tilda-blocks-page130238806.min.css?t=1796790218"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://fonts.gstatic.com"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&subset=latin,cyrillic"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "html",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "noscript",
+          "element": "",
+          "text": "<div><img src=\"https://mc.yandex.ru/watch/92509948\" style=\"position:absolute; left:-9999px;\" alt=\"\" /></div>"
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": "  "
+        }
+      ],
+      "links": [],
+      "media": [
+        "0-android-chrome-512x5.png",
+        "1-android-chrome-512x5.png"
+      ],
+      "videos": []
+    },
+    {
+      "id": "rec2090454901",
+      "type": "106",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "strong",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "strong",
+          "element": "",
+          "text": "ПОЛЬЗОВАТЕЛЬСКОЕ СОГЛАШЕНИЕ"
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "Настоящее Пользовательское соглашение (далее — Соглашение) регулирует отношения между владельцем сайта f-p.su (далее — Администрация) и любым лицом, посещающим сайт и использующим его сервисы (далее — Пользователь)."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "Начиная использование сайта f-p.su, Пользователь подтверждает, что прочитал, понял и согласен соблюдать условия настоящего Соглашения. Если Пользователь не согласен с условиями, он должен прекратить использование сайта."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "1. ОБЩИЕ ПОЛОЖЕНИЯ"
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "1.1. Сайт f-p.su (далее — Сайт) является информационной площадкой, предлагающей Пользователям информацию о психологических услугах, курсах и консультациях, а также возможность оставить заявку на их получение."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "1.2. Администрацией Сайта выступает Индивидуальный предприниматель Фельдман Павел Константинович (ИНН 183114243567)."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "1.3. Настоящее Соглашение является публичной офертой. Доступ к материалам Сайта предоставляется бесплатно, за исключением отдельно оплачиваемых услуг и курсов."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "2. ПРАВА И ОБЯЗАННОСТИ СТОРОН"
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "2.1. Пользователь имеет право:"
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "— Использовать функционал Сайта для ознакомления с информацией и оставления заявок."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "— Обращаться к Администрации с вопросами через предоставленные формы связи."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "2.2. Пользователь обязуется:"
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "— Предоставлять достоверную информацию при заполнении форм обратной связи."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "— Не предпринимать действий, которые могут рассматриваться как нарушающие нормальную работу Сайта."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "— Не использовать материалы Сайта в коммерческих целях без предварительного письменного согласия Администрации."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "2.3. Администрация имеет право:"
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "— Изменять правила пользования Сайтом, а также изменять содержание данного Сайта. Изменения вступают в силу с момента публикации новой редакции Соглашения на Сайте."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "— Ограничить доступ к Сайту в случае нарушения Пользователем условий настоящего Соглашения."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "3. ИНТЕЛЛЕКТУАЛЬНАЯ СОБСТВЕННОСТЬ"
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "3.1. Все объекты, размещенные на Сайте, в том числе элементы дизайна, текст, графические изображения, иллюстрации, видео, программы обучающих курсов и иные объекты (далее — Контент), являются объектами исключительных прав Администрации."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "3.2. Использование Контента, а также каких-либо иных элементов Сайта возможно только в рамках функционала, предлагаемого Сайтом. Никакие элементы Сайта не могут быть использованы иным образом без предварительного разрешения правообладателя. Под использованием подразумеваются: воспроизведение, копирование, переработка, распространение на любой основе и т.д."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "4. ОГРАНИЧЕНИЕ ОТВЕТСТВЕННОСТИ (ОБЯЗАТЕЛЬНО ДЛЯ ОЗНАКОМЛЕНИЯ)"
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "4.1. Информация, предоставляемая на Сайте, носит ознакомительный характер."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "4.2. Услуги и консультации, информацию о которых можно получить на Сайте, не являются медицинскими услугами и не заменяют квалифицированную психиатрическую или медицинскую помощь."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "4.3. Администрация не несет ответственности за любые прямые или косвенные убытки, возникшие в результате использования или невозможности использования Сайта, а также в результате действий Пользователя, совершенных на основании информации, полученной на Сайте или в ходе консультаций/курсов. Ответственность за принятие жизненных решений всегда лежит на самом Пользователе."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "4.4. Сайт может содержать ссылки на другие ресурсы в сети Интернет. Администрация не несет ответственности за доступность этих ресурсов и за их контент."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "5. ОБРАБОТКА ПЕРСОНАЛЬНЫХ ДАННЫХ"
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "5.1. Принимая условия настоящего Соглашения, Пользователь дает согласие на обработку своих персональных данных в соответствии с Политикой в отношении обработки персональных данных, размещенной по адресу: https://f-p.su/privacy, и Согласием на обработку персональных данных."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "6. РАЗРЕШЕНИЕ СПОРОВ"
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "6.1. До обращения в суд с иском по спорам, возникающим из отношений между Пользователем и Администрацией, обязательным является предъявление претензии (письменного предложения о добровольном урегулировании спора)."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "6.2. Получатель претензии в течение 30 (тридцати) календарных дней со дня ее получения письменно уведомляет заявителя претензии о результатах ее рассмотрения."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "6.3. При недостижении соглашения спор будет передан на рассмотрение в судебный орган по месту нахождения Администрации в соответствии с действующим законодательством РФ."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "7. ПРОЧИЕ УСЛОВИЯ"
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "7.1. Администрация не принимает встречные предложения от Пользователя относительно изменений настоящего Пользовательского соглашения."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "7.2. Отзывы Пользователя, размещенные на Сайте, не являются конфиденциальной информацией и могут быть использованы Администрацией без ограничений."
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "8. РЕКВИЗИТЫ АДМИНИСТРАЦИИ"
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "Индивидуальный предприниматель Фельдман Павел Константинович"
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "ИНН: 183114243567"
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "ОГРНИП: 325180000021696"
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "Адрес: Удмуртская Республика, г. Ижевск"
+        },
+        {
+          "tag": "br",
+          "element": "",
+          "attrs": {}
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": "Электронная почта: paul.feldman@bk.ru"
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [],
+      "media": [],
+      "videos": []
+    }
+  ]
+}

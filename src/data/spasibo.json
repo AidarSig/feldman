@@ -1,0 +1,780 @@
+{
+  "url": "https://f-p.su/spasibo",
+  "sha256": "590f3ba98e5ee899997fd4e1aca1021a436a4143a891a896f68e9608ddf622a3",
+  "meta": [
+    {
+      "charset": "utf-8"
+    },
+    {
+      "http-equiv": "Content-Type",
+      "content": "text/html; charset=utf-8"
+    },
+    {
+      "name": "viewport",
+      "content": "width=device-width, initial-scale=1.0"
+    },
+    {
+      "name": "yandex-verification",
+      "content": "0855d2efa5402fb2"
+    },
+    {
+      "property": "og:url",
+      "content": "https://f-p.su/spasibo"
+    },
+    {
+      "property": "og:title",
+      "content": "Спасибо"
+    },
+    {
+      "property": "og:description",
+      "content": ""
+    },
+    {
+      "property": "og:type",
+      "content": "website"
+    },
+    {
+      "property": "og:image",
+      "content": "https://thb.tildacdn.com/tild6532-3765-4232-b033-343761386462/-/resize/504x/IMG_0020.JPG"
+    },
+    {
+      "name": "format-detection",
+      "content": "telephone=no"
+    },
+    {
+      "http-equiv": "x-dns-prefetch-control",
+      "content": "on"
+    },
+    {
+      "name": "msapplication-TileColor",
+      "content": "#000000"
+    },
+    {
+      "name": "msapplication-TileImage",
+      "content": "https://static.tildacdn.com/tild3436-6139-4461-b233-353463353130/android-chrome-512x5.png"
+    },
+    {
+      "itemprop": "image",
+      "content": "https://static.tildacdn.com/tild6532-3765-4232-b033-343761386462/IMG_0020.JPG"
+    }
+  ],
+  "blocks": [
+    {
+      "id": "document",
+      "type": "document",
+      "parts": [
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "title",
+          "element": "",
+          "text": "Спасибо"
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "meta",
+          "element": "",
+          "attrs": {
+            "content": "Спасибо"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://f-p.su/spasibo"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://ws.tildacdn.com"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/tild3331-3038-4232-a537-616165343930/favicon.ico"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/tild3133-6336-4531-b133-396166623031/android-chrome-512x5.png"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/tild3133-6336-4531-b133-396166623031/android-chrome-512x5.png"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/tild3133-6336-4531-b133-396166623031/android-chrome-512x5.png"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/tild3133-6336-4531-b133-396166623031/android-chrome-512x5.png"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/css/tilda-grid-3.0.min.css"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/ws/project6603890/tilda-blocks-page69577611.min.css?t=1796790218"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://fonts.gstatic.com"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://fonts.googleapis.com/css2?family=Raleway:wght@300;400;500;600;700&subset=latin,cyrillic"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "link",
+          "element": "",
+          "attrs": {
+            "href": "https://static.tildacdn.com/css/tilda-animation-2.0.min.css"
+          }
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "head",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "html",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "noscript",
+          "element": "",
+          "text": "<div><img src=\"https://mc.yandex.ru/watch/92509948\" style=\"position:absolute; left:-9999px;\" alt=\"\" /></div>"
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "body",
+          "element": "",
+          "text": "  "
+        }
+      ],
+      "links": [],
+      "media": [
+        "0-android-chrome-512x5.png",
+        "1-android-chrome-512x5.png"
+      ],
+      "videos": []
+    },
+    {
+      "id": "rec1054352476",
+      "type": "396",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1672961187354",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1672961187354",
+          "attrs": {
+            "aria-label": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "1672961187354",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1672961187354",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1672961362937",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1672961362937",
+          "attrs": {
+            "aria-label": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "1672961362937",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1672961362937",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1748161397280",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1748161397280",
+          "text": " "
+        },
+        {
+          "tag": "img",
+          "element": "1748161397280",
+          "attrs": {
+            "alt": ""
+          }
+        },
+        {
+          "tag": "div",
+          "element": "1748161397280",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1748161397280",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1672960657913",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1672960657913",
+          "attrs": {
+            "href": "http://project6603890.tilda.ws/"
+          }
+        },
+        {
+          "tag": "a",
+          "element": "1672960657913",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1672960657913",
+          "text": " "
+        },
+        {
+          "tag": "span",
+          "element": "1672960657913",
+          "text": "Вернуться на главную "
+        },
+        {
+          "tag": "div",
+          "element": "1672960657913",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1672960657913",
+          "text": " "
+        },
+        {
+          "tag": "a",
+          "element": "1672960657913",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1672960657913",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1672961649303",
+          "text": " "
+        },
+        {
+          "tag": "h1",
+          "element": "1672961649303",
+          "text": "Ваша заявка получена, Скоро свяжусь в вами!"
+        },
+        {
+          "tag": "strong",
+          "element": "1672961649303",
+          "attrs": {}
+        },
+        {
+          "tag": "strong",
+          "element": "1672961649303",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "1672961649303",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [
+        "http://project6603890.tilda.ws/"
+      ],
+      "media": [
+        "28-i1nWQOQiG6Y07QbLkZlC.png"
+      ],
+      "videos": []
+    },
+    {
+      "id": "rec1054352481",
+      "type": "674",
+      "parts": [
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        },
+        {
+          "tag": "div",
+          "element": "",
+          "text": " "
+        }
+      ],
+      "links": [],
+      "media": [
+        "14-IMG_0020.JPG"
+      ],
+      "videos": []
+    }
+  ]
+}

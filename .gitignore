@@ -1,0 +1,15 @@
+node_modules/
+dist/
+temp/
+.DS_Store
+playwright-report/
+test-results/
+.env*.local
+.env
+.env.*
+!.env.example
+input/*
+!input/scraped/
+input/scraped/*
+!input/scraped/sitemap.json
+qa/

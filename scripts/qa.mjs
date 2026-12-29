@@ -1,0 +1,357 @@
+import { chromium, expect } from '@playwright/test'
+import fs from 'node:fs'
+import sharp from 'sharp'
+const pass = process.argv[2] || 'pass1',
+  dir = 'qa/' + pass
+fs.mkdirSync(dir, { recursive: true })
+fs.mkdirSync('temp', { recursive: true })
+const raw = JSON.parse(
+  fs.readFileSync('input/scraped/raw-content.json'),
+).home.blocks.slice(1)
+const url = 'http://127.0.0.1:4173/feldman/'
+const browser = await chromium.launch({ args: ['--mute-audio'] })
+try {
+  await Promise.all(
+    [1440, 390].map(async (width) => {
+      const mobile = width === 390,
+        height = mobile ? 844 : 900,
+        name = mobile ? 'mobile-390' : 'desktop-1440'
+      const p = await browser.newPage({
+        viewport: { width, height },
+        isMobile: mobile,
+        hasTouch: mobile,
+      })
+      p.setDefaultTimeout(4000)
+      const errors = [],
+        seen = new Set(),
+        mismatches = new Set(),
+        links = new Set()
+      p.on('pageerror', (e) => errors.push(String(e)))
+      p.on('console', (m) => {
+        if (m.type() === 'error') errors.push(m.text())
+      })
+      p.on('response', (r) => {
+        if (r.status() >= 400) errors.push([r.status(), r.url()])
+      })
+      p.on('requestfailed', (r) => errors.push([r.url(), r.failure()]))
+      const expected = new Map()
+      raw.forEach((b, i) =>
+        b.parts
+          .filter((x) => x.text?.trim())
+          .forEach((x, j) => expected.set(i + '.' + j, x.text)),
+      )
+      async function check() {
+        const contents = await p.evaluate(() => ({
+          parts: Array.from(document.querySelectorAll('[data-copy]'), (e) => [
+            e.dataset.copy,
+            e.textContent,
+          ]),
+          links: Array.from(
+            document.links,
+            (e) => e.dataset.source || e.getAttribute('href'),
+          ),
+          overflow: document.documentElement.scrollWidth > innerWidth,
+        }))
+        if (contents.overflow) errors.push('overflow')
+        for (const [id, str] of contents.parts) {
+          seen.add(id)
+          if (expected.get(id) !== str) mismatches.add(id)
+        }
+        contents.links.forEach((x) => links.add(x))
+      }
+      await p.goto(url, { waitUntil: 'networkidle' })
+      await p.locator('.buttons .white').click()
+      await expect(p.locator('.booking aside a')).toHaveAttribute(
+        'href',
+        'https://f-p.su/#popup:myformTest',
+      )
+      await p.evaluate(() => document.fonts.ready)
+      await p.screenshot({ path: dir + '/' + name + '-form.png' })
+      await p.keyboard.press('Escape')
+      let accept = false
+      await p.route('**/booking-test', (route) =>
+        route.fulfill({ json: { success: accept } }),
+      )
+      await p.route(url, async (route) => {
+        const res = await route.fetch()
+        await route.fulfill({
+          response: res,
+          body: (await res.text()).replace(
+            'name="booking-url" content=""',
+            'name="booking-url" content="/booking-test"',
+          ),
+        })
+      })
+      for (const { path } of JSON.parse(
+        fs.readFileSync('src/generated/content.json'),
+      ).routes) {
+        await p.goto(url + path.slice(1))
+        await expect(p.locator('main.stub h1')).toBeVisible()
+        await p.evaluate(() => document.fonts.ready)
+        if (
+          await p.evaluate(
+            () => document.documentElement.scrollWidth > innerWidth,
+          )
+        )
+          errors.push(path + ' overflow')
+      }
+      await p.goto(url)
+      await p.waitForSelector('h1')
+      await p.evaluate(async () => {
+        await document.fonts.ready
+        for (
+          let i = 0;
+          i < document.body.scrollHeight;
+          i += innerHeight * 0.85
+        ) {
+          scrollTo(0, i)
+          await new Promise((r) => setTimeout(r, 36))
+        }
+        await Promise.all(
+          Array.from(document.images, (x) => {
+            x.loading = 'eager'
+            return x.decode()
+          }),
+        )
+        scrollTo(0, 0)
+      })
+      await p.waitForTimeout(300)
+      await check()
+      const path = dir + '/' + name + '.png'
+      await p.screenshot({ path, fullPage: true, animations: 'disabled' })
+      fs.copyFileSync(path, dir + '/full-' + name + '.png')
+      for (const [key, selector] of Object.entries({
+        hero: '.cover',
+        'block2-method': '#method',
+        tracks: '.directory',
+        express: '#express',
+        about: '#obomne',
+      })) {
+        const clip = await p.locator(selector).evaluate((el) => {
+          const rect = el.getBoundingClientRect()
+          return {
+            x: 0,
+            y: Math.floor(rect.top),
+            width: innerWidth,
+            height: Math.ceil(rect.bottom) - Math.floor(rect.top),
+          }
+        })
+        await p.screenshot({
+          path: dir + '/' + key + '-' + width + '.png',
+          clip,
+          fullPage: true,
+          animations: 'disabled',
+        })
+      }
+      const gap = await p.evaluate(
+        () =>
+          document.querySelector('.methodEdge').getBoundingClientRect().top -
+          document.querySelector('.methodPortrait img').getBoundingClientRect()
+            .bottom,
+      )
+      expect(gap).toBe(0)
+      await expect(
+        p.locator('footer a[href*="utm_campaign=feldman"]'),
+      ).toBeVisible()
+      if (!mobile) {
+        for (const selector of ['h3', 'li', '.trackMore']) {
+          const y = await p
+            .locator('.trackPair .trackColumn')
+            .evaluateAll(
+              (columns, selector) =>
+                columns.map(
+                  (c) => c.querySelector(selector).getBoundingClientRect().top,
+                ),
+              selector,
+            )
+          expect(y).toHaveLength(2)
+          expect(y[0]).toBe(y[1])
+        }
+      }
+      await p.evaluate(() => scrollTo(0, 0))
+      const { height: h } = await sharp(path).metadata()
+      console.log(name, h, errors)
+      await sharp(path)
+        .resize(mobile ? 120 : 320)
+        .png()
+        .toFile('temp/' + name + '.png')
+      await p.screenshot({ path: 'temp/top' + width + '.png' })
+      if (!mobile) {
+        await p.screenshot({ path: dir + '/hero-1440x900.png' })
+        await p.locator('#otzivi').evaluate((el) => el.scrollIntoView())
+        await p.waitForTimeout(300)
+        await p.screenshot({ path: dir + '/reviews-1440x900.png' })
+        await p.evaluate(() => scrollTo(0, 0))
+      }
+      await p.locator('.hamb').click()
+      await p.waitForTimeout(420)
+      await p.screenshot({ path: dir + '/' + name + '-menu.png' })
+      await check()
+      await p.keyboard.press('Escape')
+      await p.waitForSelector('.contentsDialog', { state: 'detached' })
+      await p.emulateMedia({ reducedMotion: 'reduce' })
+      for (let i = 0; i < 25; i++) {
+        const review = p.locator('[data-review="' + i + '"]')
+        await expect(review).toBeVisible()
+        await check()
+        const link = review.locator('a')
+        if (await link.count()) {
+          await link.click()
+          await expect(p.locator('.reader')).toBeVisible()
+          await check()
+          if (i === 0)
+            await p.screenshot({ path: dir + '/' + name + '-reader.png' })
+          await p.keyboard.press('Escape')
+        }
+        await p.locator('.turn button').last().click()
+      }
+      await expect(p.locator('[data-review="0"]')).toBeVisible()
+      if (mobile) {
+        const quote = p.locator('.showcase')
+        await quote.dispatchEvent('touchstart', {
+          touches: [{ identifier: 0, clientX: 260, clientY: 240 }],
+        })
+        await quote.dispatchEvent('touchend', {
+          changedTouches: [{ identifier: 0, clientX: 42, clientY: 240 }],
+        })
+        await expect(p.locator('[data-review="1"]')).toBeVisible()
+      }
+      await p.locator('.turn button').first().press('ArrowRight')
+      for (const tab of await p.locator('.filters button').all()) {
+        await tab.click()
+        await expect(tab).toHaveAttribute('aria-pressed', 'true')
+        await p.locator('.entry:visible h3 button').first().click()
+        await check()
+      }
+      await p.locator('.filters button').first().click()
+      for (const testWidth of [width, mobile ? 1440 : 390]) {
+        await p.setViewportSize({ width: testWidth, height })
+        await p.locator('.scan img').evaluate((img) => img.decode())
+        for (const i of [0, 1]) {
+          const isPhone = testWidth === 390
+          if (isPhone) {
+            await p.locator('.trackTabs button').nth(i).click()
+            await p.waitForTimeout(430)
+          }
+          const track = isPhone
+            ? '.directory .mobile .side' + i
+            : '.trackPair .side' + i
+          await expect(p.locator(track + ' li')).toHaveCount(i === 0 ? 29 : 20)
+          await check()
+          await p.locator(track + ' .trackMore').click()
+          await expect(p.locator('.reader')).toBeVisible()
+          await check()
+          await p.keyboard.press('Escape')
+        }
+      }
+      await p.setViewportSize({ width, height })
+      await p.locator('.scan img').evaluate((img) => img.decode())
+      await p.locator('.screen button').click()
+      await p.waitForFunction(
+        () => document.querySelector('video').currentTime > 0.3,
+        null,
+        { timeout: 5000 },
+      )
+      console.log(
+        width,
+        await p.locator('video').evaluate((v) => {
+          v.playbackRate = 8
+          return [v.error?.message, v.currentTime, v.videoWidth]
+        }),
+      )
+
+      await p.waitForTimeout(300)
+      for (const summary of await p.locator('main summary').all()) {
+        await summary.click()
+        if (!(await summary.evaluate((el) => el.parentElement.open)))
+          throw Error('unopened fold')
+        await check()
+      }
+      await p.locator('.zoom').click()
+      await p.waitForFunction(() => {
+        const image = document.querySelector('dialog[open] img')
+        return (
+          image?.complete &&
+          image.naturalWidth &&
+          image.currentSrc.includes('/images/47')
+        )
+      })
+      await p.screenshot({ path: dir + '/' + name + '-gallery.png' })
+      await p.locator('dialog .controls button').last().click()
+      await expect(p.locator('dialog img')).toHaveAttribute(
+        'alt',
+        'Документ об образовании 2',
+      )
+      await p.waitForFunction(() => {
+        const image = document.querySelector('dialog[open] img')
+        return (
+          image?.complete &&
+          image.naturalWidth &&
+          image.currentSrc.includes('/images/48')
+        )
+      })
+      await p.keyboard.press('Escape')
+      for (const n of [63, 55, 57, 59, 61, 52]) {
+        const hash = raw[n].parts.find((p) => p.attrs?.['data-tooltip-hook'])
+          .attrs['data-tooltip-hook']
+        await p
+          .locator('a[data-source="' + hash + '"]')
+          .first()
+          .click()
+        await p.waitForSelector('dialog.booking')
+        await check()
+        const form = p.locator('dialog form')
+        await form.locator('button').click()
+        await expect(form.locator('input:invalid').first()).toBeVisible()
+        await form.locator('[name=Name]').fill('Тест')
+        await form.locator('[name=Phone]').fill('79000000000')
+        await expect(form.locator('[name=Phone]')).toHaveValue(
+          '+7 (900) 000-00-00',
+        )
+        await form.locator('[type=radio]').first().check()
+        await form.locator('[type=checkbox]').check()
+        if (n === 63) {
+          await form.locator('button').click()
+          await expect(form.locator('[role=alert]')).toBeVisible()
+          accept = true
+        }
+        await form.locator('button').click()
+        await expect(p.locator('dialog [role=status]')).toBeVisible()
+        await check()
+        await p.keyboard.press('Escape')
+      }
+      await p.waitForFunction(
+        () => document.querySelector('video').ended,
+        null,
+        { timeout: 30000 },
+      )
+      const report = {
+        width,
+        height: h,
+        errors,
+        expected: expected.size,
+        seen: seen.size,
+        mismatches: [...mismatches],
+        missing: [...expected.keys()].filter((k) => !seen.has(k)),
+        unseenLinks: [...new Set(raw.flatMap((b) => b.links))].filter(
+          (l) => !links.has(l),
+        ),
+      }
+      console.log(report)
+      fs.writeFileSync(
+        dir + '/' + name + '.json',
+        JSON.stringify(report, null, 2),
+      )
+      await p.close()
+      if (
+        errors.length ||
+        mismatches.size ||
+        report.missing.length ||
+        report.unseenLinks.length
+      )
+        process.exitCode = 1
+    }),
+  )
+} finally {
+  await browser.close()
+}
