@@ -417,13 +417,6 @@ summary::-webkit-details-marker {
   display: flex;
   gap: 8px;
 }
-.stub {
-  min-height: 70vh;
-  padding-block: 120px;
-}
-.stub h1 {
-  margin: 36px 0;
-}
 dialog {
   padding: 0;
   border: none;
@@ -474,12 +467,12 @@ dialog::backdrop {
   gap: 4px;
   min-height: 44px;
 }
-.booking aside,
 .consent {
   font-size: 14px;
 }
+.booking h2 svg {display:inline; margin-left:6px;color:var(--amber)}
 .booking a:not(.btn) {
-  text-decoration: underline;
+  text-decoration: underline; text-decoration-thickness:1px;text-underline-offset:4px;
 }
 .consent {
   display: flex;
@@ -719,13 +712,6 @@ dialog::backdrop {
     min-height: 44px;
   }
 }
-.booking aside {
-  padding: 16px;
-  background: var(--shade);
-}
-.booking aside a {
-  margin-top: 12px;
-}
 /* Обложка */
 .cover {
   --mast: 100px;
@@ -953,7 +939,7 @@ dialog::backdrop {
   background: #0e0e10;
 }
 .contentsDialog .inside {
-  padding: 42px 0;
+  padding: 84px 0 42px;
 }
 .contentsDialog .dismiss i {
   width: 24px;
@@ -1101,7 +1087,9 @@ h2 {
   margin-bottom: 24px;
 }
 .archive {
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: 6px;
   font: 12px/1.5 var(--mono);
   margin-top: 24px;
   color: var(--sub);
@@ -1119,14 +1107,11 @@ h2 {
 .cinema .between {
   grid-column: 1/4;
 }
-.filmNote h2 {
-  font-size: clamp(38px, 4vw, 60px);
-  margin-bottom: 16px;
-}
-.filmNote p {
-  font-size: 18px;
-  margin-bottom: 24px;
-  max-width: 22ch;
+.filmNote {
+  font-size:clamp(18px,1.56vw,24px);
+  line-height:1.45;
+  max-width:32ch;
+  text-wrap:pretty;
 }
 .cinema .between {
   align-self: end;
@@ -1176,6 +1161,7 @@ h2 {
   margin-top: 12px;
 }
 .ledgerIntro strong {
+  white-space:nowrap;
   font: 500 27px/1.3 var(--display);
 }
 .filters {
@@ -1185,6 +1171,7 @@ h2 {
   border-bottom: 1px solid var(--night);
 }
 .filters button {
+  display:grid;place-items:center;min-width:44px;
   padding: 16px 0 14px;
   border-bottom: 3px solid transparent;
   color: var(--sub);
@@ -1596,7 +1583,7 @@ blockquote {
   }
   .filters {
     display: grid;
-    grid-template-columns: auto auto;
+    grid-template-columns: repeat(4,1fr);
     gap: 0 14px;
     margin-top: 24px;
   }
@@ -2147,14 +2134,6 @@ blockquote {
   grid-column: span 5;
   font: 500 clamp(26px, 2.85vw, 42px)/1.14 var(--display);
   letter-spacing: -0.015em;
-}
-.expressName .mono {
-  display: block;
-  margin-bottom: 16px;
-  color: var(--amber);
-}
-.expressName .mono:before {
-  content: 'ЭКСПРЕСС';
 }
 .expressStrip strong {
   grid-column: span 4;

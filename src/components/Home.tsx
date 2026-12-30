@@ -1,4 +1,4 @@
-import { useLayoutEffect, useRef, useState, type ReactNode } from 'react'
+import { useLayoutEffect, useRef, useState } from 'react'
 import { Services } from './Services'
 import { Reviews } from './Reviews'
 import { ArrowUpRight, ArrowLeft, ArrowRight, Play, Expand } from 'lucide-react'
@@ -17,14 +17,6 @@ import {
   blocks,
 } from './content'
 import { Modal } from './Modal'
-
-function folio(n: string, s: ReactNode) {
-  return (
-    <div className="mono folio">
-      <b>{n}</b> / {s}
-    </div>
-  )
-}
 
 function Cover() {
   const portrait = asset('images/cover.png')
@@ -117,18 +109,13 @@ function Method() {
     <>
       <section id="method" className="method">
         <div className="wrap">
-          {folio('01', 'Метод')}
           <h2>{t(1)}</h2>
         </div>
         <div className="methodSpread">
           <div className="methodPortrait">
             <Photo n={32} alt="Павел с очками в руках" />
           </div>
-          <div className="methodEdge ink">
-            <div className="wrap mono">
-              {t(14)} / {t(14, 1)}
-            </div>
-          </div>
+          <div className="methodEdge ink" />
           <div className="read">
             {prose(45, 0, 2)}
             <Fold title={t(45, 2)} id={hook(45).slice(1)}>
@@ -148,11 +135,10 @@ function Method() {
             <a
               className="archive"
               href={url(2, 1)}
-              title="Исходный файл удалён из Dropbox"
               target="_blank"
               rel="noopener noreferrer"
             >
-              Архив видео / {t(2, 2)} ↗
+              {t(2, 2)} <ArrowUpRight size={16} />
             </a>
           </div>
         </div>
@@ -166,10 +152,7 @@ function Cinema() {
     <section className="ink cinema" id="rec1054329181">
       <div className="wrap">
         <div className="filmNote">
-          {folio('02', <a href={url(17, 0)}>Видеозал</a>)}
-          <h2>{t(0)}</h2>
-          <p>{t(0, 8)}</p>
-          <span className="mono">02:09</span>
+          <a href={url(17, 0)}>{t(0, 15)}</a>
         </div>
         <div id="playvideo" className="screen">
           {play ? (
@@ -197,7 +180,7 @@ function Cinema() {
             target="_blank"
             rel="noopener noreferrer"
           >
-            Rutube ↗
+            <ArrowUpRight aria-label="Rutube" />
           </a>
           {action(0, 11, 1, 'btn outline')}
         </div>
@@ -212,19 +195,28 @@ function About() {
         <figure className="stick aboutPic">
           <Photo n={40} alt="Павел за чтением" />
           <figcaption>
-            {t(14)} / {t(14, 1)}
+            {t(14)}
+            <br />
+            {t(14, 1)}
           </figcaption>
           <div className="contacts">
-            <A to={url(14, 0)}>Telegram ↗</A>
-            <A to={url(14, 1)}>WhatsApp ↗</A>
+            <A to={url(14, 0)}>
+              {t(63, 5)} <ArrowUpRight size={16} />
+            </A>
+            <A to={url(14, 1)}>
+              {t(63, 6)} <ArrowUpRight size={16} />
+            </A>
           </div>
         </figure>
         <div className="read">
-          {folio('06', 'Автор')}
           <h2>{t(14, 2)}</h2>
-          {prose(14, 3)}
+          {prose(14, 3, 7)}
+          <p>
+            {t(14, 7)}
+            <br />
+            {t(14, 8)}
+          </p>
           <Fold title={t(50)} id={hook(50).slice(1)}>
-            <p>{t(0, 15)}</p>
             {prose(50, 1)}
           </Fold>
         </div>
@@ -289,7 +281,6 @@ function Education() {
   )
   return (
     <section id="education" className="wrap band education">
-      {folio('07', 'Документы')}
       <h2>{t(19)}</h2>
       <div className="split">
         <button
@@ -332,7 +323,6 @@ function Courses() {
     <section id="cours_e">
       <div className="wrap course">
         <div className="band">
-          {folio('08', 'Курсы')}
           <h2>
             <A to={url(24, 0)}>{t(24)}</A>
           </h2>
@@ -340,7 +330,9 @@ function Courses() {
             <div className="read">
               {prose(24, 1, 3)}
               <p>
-                {t(24, 3)} <strong>{t(24, 4)}</strong>
+                {t(24, 3)}
+                <br />
+                <strong>{t(24, 4)}</strong>
               </p>
             </div>
             {action(24, 5, 1)}
@@ -376,7 +368,6 @@ function Press() {
     <>
       <section id="articles" className="shade">
         <div className="wrap band press">
-          {folio('10', 'Публикации')}
           <h2>{t(37)}</h2>
           <div>
             {blocks[37].links.map((link, i) => (

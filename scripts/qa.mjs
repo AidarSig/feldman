@@ -1,3 +1,4 @@
+import { visibleCopy } from './visible-copy.mjs'
 import { chromium, expect } from '@playwright/test'
 import fs from 'node:fs'
 import sharp from 'sharp'
@@ -8,7 +9,7 @@ fs.mkdirSync('temp', { recursive: true })
 const raw = JSON.parse(
   fs.readFileSync('input/scraped/raw-content.json'),
 ).home.blocks.slice(1)
-const url = 'http://127.0.0.1:4173/feldman/'
+const url = process.env.QA_URL || 'http://127.0.0.1:4173/feldman/'
 const browser = await chromium.launch({ args: ['--mute-audio'] })
 try {
   await Promise.all(
@@ -40,18 +41,21 @@ try {
           .filter((x) => x.text?.trim())
           .forEach((x, j) => expected.set(i + '.' + j, x.text)),
       )
+      if (fs.existsSync('temp/verbatim/live.json')) {
+        const live = JSON.parse(fs.readFileSync('temp/verbatim/live.json')).home
+        const fresh = new Map()
+        live.forEach((xs, i) =>
+          xs
+            .filter((x) => x.trim())
+            .forEach((value, j) => fresh.set(i + '.' + j, value)),
+        )
+        expect([...expected]).toEqual([...fresh])
+      }
+      const words = new Set(expected.values())
       async function check() {
-        const contents = await p.evaluate(() => ({
-          parts: Array.from(document.querySelectorAll('[data-copy]'), (e) => [
-            e.dataset.copy,
-            e.textContent,
-          ]),
-          links: Array.from(
-            document.links,
-            (e) => e.dataset.source || e.getAttribute('href'),
-          ),
-          overflow: document.documentElement.scrollWidth > innerWidth,
-        }))
+        const contents = await p.evaluate(visibleCopy)
+        for (const value of contents.unmarked)
+          if (!words.has(value)) mismatches.add('extra ' + value)
         if (contents.overflow) errors.push('overflow')
         for (const [id, str] of contents.parts) {
           seen.add(id)
@@ -60,8 +64,26 @@ try {
         contents.links.forEach((x) => links.add(x))
       }
       await p.goto(url, { waitUntil: 'networkidle' })
+      const lead = p.locator('.ledgerIntro p').nth(2)
+      expect(await lead.textContent()).toBe(
+        expected.get('5.4') + expected.get('5.5'),
+      )
+      for (const [first, last] of [
+        ['5.0', '5.1'],
+        ['14.7', '14.8'],
+        ['24.3', '24.4'],
+      ]) {
+        const row = p
+          .locator('[data-copy="' + first + '"]')
+          .first()
+          .locator('..')
+        expect(await row.textContent()).toBe(
+          expected.get(first) + expected.get(last),
+        )
+        await expect(row.locator('br')).toHaveCount(1)
+      }
       await p.locator('.buttons .white').click()
-      await expect(p.locator('.booking aside a')).toHaveAttribute(
+      await expect(p.locator('.booking h2 a')).toHaveAttribute(
         'href',
         'https://f-p.su/#popup:myformTest',
       )
@@ -86,7 +108,7 @@ try {
         fs.readFileSync('src/generated/content.json'),
       ).routes) {
         await p.goto(url + path.slice(1))
-        await expect(p.locator('main.stub h1')).toBeVisible()
+        await expect(p.locator('main h1')).toBeVisible()
         await p.evaluate(() => document.fonts.ready)
         if (
           await p.evaluate(
@@ -187,6 +209,9 @@ try {
       await p.waitForTimeout(420)
       await p.screenshot({ path: dir + '/' + name + '-menu.png' })
       await check()
+      await p.setViewportSize({ width: mobile ? 1440 : 390, height })
+      await check()
+      await p.setViewportSize({ width, height })
       await p.keyboard.press('Escape')
       await p.waitForSelector('.contentsDialog', { state: 'detached' })
       await p.emulateMedia({ reducedMotion: 'reduce' })
@@ -301,6 +326,10 @@ try {
         await p.waitForSelector('dialog.booking')
         await check()
         const form = p.locator('dialog form')
+        await expect(form.locator('[name=Phone]')).toHaveAttribute(
+          'placeholder',
+          raw[n].parts.find((p) => p.attrs?.placeholder).attrs.placeholder,
+        )
         await form.locator('button').click()
         await expect(form.locator('input:invalid').first()).toBeVisible()
         await form.locator('[name=Name]').fill('Тест')
@@ -317,6 +346,14 @@ try {
         }
         await form.locator('button').click()
         await expect(p.locator('dialog [role=status]')).toBeVisible()
+        const payment = raw[n].parts.find((p) =>
+          p.attrs?.href?.startsWith('#order:'),
+        )
+        if (payment)
+          await expect(p.locator('dialog [role=status] a')).toHaveAttribute(
+            'data-source',
+            payment.attrs.href,
+          )
         await check()
         await p.keyboard.press('Escape')
       }

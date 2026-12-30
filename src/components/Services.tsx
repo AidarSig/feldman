@@ -1,11 +1,19 @@
 import { useEffect, useState } from 'react'
 import { useLocation } from 'react-router-dom'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
-import { Plus, ArrowUpRight } from 'lucide-react'
+import {
+  Plus,
+  ArrowUpRight,
+  List,
+  MessagesSquare,
+  ClipboardList,
+  Clock,
+} from 'lucide-react'
 import { action, t, copy, list, prose, url, hook } from './content'
 import { Modal } from './Modal'
 
-const groups = ['Все услуги', 'Консультации', 'Диагностика', 'Экспресс-помощь']
+const groups = [List, MessagesSquare, ClipboardList, Clock]
+const labels = ['Все услуги', copy[5][3], copy[8][3], copy[52][0]]
 const rows = [
   [7, 0, 2, 1, 0, 1],
   [7, 3, 5, 4, 1, 1],
@@ -19,20 +27,20 @@ function Ledger() {
   const reduce = useReducedMotion()
   return (
     <section id="konsult" className="wrap band ledger">
-      <div className="folio mono">
-        <b>03</b> / Практика
-      </div>
       <div className="ledgerIntro">
         <div>
           <h2>{t(5, 3)}</h2>
           <p>
-            {t(5)} {t(5, 1)}
+            {t(5)}
+            <br />
+            {t(5, 1)}
           </p>
         </div>
         <div>
           <p>{t(5, 2)}</p>
           <p>
-            <strong>{t(5, 5)}</strong> {t(5, 4)}
+            {t(5, 4)}
+            <strong>{t(5, 5)}</strong>
           </p>
           <p>
             <strong>{t(5, 6)}</strong> {t(5, 7)}
@@ -45,16 +53,17 @@ function Ledger() {
         aria-label="Категории услуг"
         className="filters"
       >
-        {groups.map((label, i) => (
+        {groups.map((Icon, i) => (
           <button
             key={i}
             aria-pressed={group === i}
+            aria-label={labels[i]}
             onClick={() => {
               select(i)
               setOpen(-1)
             }}
           >
-            {label}
+            <Icon size={20} />
           </button>
         ))}
       </div>
@@ -65,7 +74,9 @@ function Ledger() {
           className="entry"
         >
           <div>
-            <span className="mono">[ 0{i + 1} ]</span>
+            <span className="mono" aria-hidden="true">
+              <Clock size={16} />
+            </span>
             <h3>
               <button
                 aria-expanded={open === i}
@@ -76,8 +87,8 @@ function Ledger() {
               </button>
             </h3>
             <div className="price">
-              {i === 1 || i === 2 ? <del>{t(b, price + 1)}</del> : null}
               {t(b, price)}
+              {i === 1 || i === 2 ? <del>{t(b, price + 1)}</del> : null}
             </div>
             {action(i === 4 ? 12 : b, button, link, 'btn outline')}
           </div>
@@ -93,7 +104,9 @@ function Ledger() {
                   {i < 3 ? (
                     <>
                       <p>
-                        {t(5)} {t(5, 1)}
+                        {t(5)}
+                        <br />
+                        {t(5, 1)}
                       </p>
                       {prose(45, 0, 1)}
                     </>
@@ -131,7 +144,6 @@ function Tracks() {
     return (
       <article className={'trackColumn side' + i} key={i}>
         <div className="trackTitle">
-          <span aria-hidden="true">0{i + 1}</span>
           <h3>{t(10, 9 * i)}</h3>
         </div>
         <div className="trackItems">
@@ -155,7 +167,7 @@ function Tracks() {
   return (
     <section className="wrap band directory" id="popup:infoblock">
       <div className="folio mono">
-        05 / <a href={url(10, 0)}>{t(9, 1)}</a>
+        <a href={url(10, 0)}>{t(9, 1)}</a>
       </div>
       <h2>{t(9)}</h2>
       <div className="trackPair">
@@ -170,7 +182,6 @@ function Tracks() {
               aria-pressed={i === selected}
               onClick={() => select(i)}
             >
-              <span className="mono">0{i + 1}</span>
               {t(10, i * 9)}
             </button>
           ))}
@@ -206,10 +217,7 @@ function Express() {
             const split = text.lastIndexOf(' ') + 1
             return (
               <>
-                <span className="expressName">
-                  <span className="mono" aria-hidden="true" />
-                  {text.slice(0, split)}
-                </span>
+                <span className="expressName">{text.slice(0, split)}</span>
                 <strong>{text.slice(split)}</strong>
               </>
             )
@@ -226,7 +234,6 @@ export function Services() {
       <Ledger />
       <section id="diagnostic" className="wrap band split diagnose">
         <div className="stick">
-          <div className="mono folio">04 / Диагностика</div>
           <h2>{t(8, 3)}</h2>
           <div className="price">{t(8, 4)}</div>
           {action(8, 5, 0)}

@@ -120,9 +120,6 @@ export function Reviews() {
       </div>
       {open && full && (
         <Modal label={copy[full][0]} kind="reader" close={() => show(false)}>
-          <div className="mono folio">
-            09 / {t(27)} / {number}
-          </div>
           <h2>{t(full)}</h2>
           <div className="read">{prose(full, 1)}</div>
         </Modal>

@@ -1,5 +1,4 @@
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
-import type { ReactNode } from 'react'
 import { Modal } from './Modal'
 import { lazy, Suspense, useEffect, useState } from 'react'
 import { useLocation, useNavigate, Route, Routes } from 'react-router-dom'
@@ -11,6 +10,28 @@ const Booking = lazy(() =>
   import('./Booking').then((m) => ({ default: m.Booking })),
 )
 import { Home } from './Home'
+import { pages, type Route as SitePath } from '../data/site'
+
+const inside = data.routes.map(({ path }) => {
+  const Page = lazy(async () => {
+    const [{ InternalPage }, page] = await Promise.all([
+      import('./InternalPage'),
+      pages[path as SitePath](),
+    ])
+    return { default: () => <InternalPage page={page} /> }
+  })
+  return (
+    <Route
+      key={path}
+      path={path}
+      element={
+        <Suspense>
+          <Page />
+        </Suspense>
+      }
+    />
+  )
+})
 
 function ScrollToTop() {
   const { pathname, hash, key, state } = useLocation()
@@ -39,7 +60,7 @@ function ScrollToTop() {
 function contacts(b = 41) {
   return (
     <div className="contacts">
-      {['Telegram', 'WhatsApp', url(b, 10).slice(4)].map((s, i) => (
+      {[copy[63][5], copy[63][6], url(b, 10).slice(4)].map((s, i) => (
         <A key={s} to={url(b, i + 8)}>
           {s}
           <ArrowUpRight size={15} />
@@ -59,25 +80,6 @@ function Contents() {
     return () => window.removeEventListener('scroll', update)
   }, [])
   function navigation(b: number) {
-    const sections: [string, ReactNode][] = [
-      [url(b, 0), t(b, 0)],
-      ['#method', 'Метод'],
-      ['#intensive', t(2, 0)],
-      ['#rec1054329181', 'Видеозал'],
-      [url(b, 2), t(b, 2)],
-      ['#diagnostic', 'Диагностика'],
-      ['#popup:infoblock', t(9, 1)],
-      ['#express', 'Экспресс-помощь'],
-      [url(b, 3), t(b, 3)],
-      ['#experience', 'Практика'],
-      ['#education', t(19)],
-      [url(b, 6), t(b, 6)],
-      [url(b, 1), t(b, 1)],
-      [url(b, 5), t(b, 5)],
-      [url(b, 4), t(b, 4)],
-      ['#clients', t(38)],
-      ['#contacts', 'Контакты'],
-    ]
     return (
       <div className={b === 41 ? 'desktop' : 'mobile'}>
         {b === 42 && (
@@ -90,10 +92,9 @@ function Contents() {
           </>
         )}
         <nav className="contentsList" aria-label="Разделы">
-          {sections.map(([link, label], i) => (
-            <A key={link} to={link}>
-              <span className="mono">{String(i + 1).padStart(2, '0')}</span>
-              {label}
+          {range(b, 0, 7).map((i) => (
+            <A key={i} to={url(b, i)}>
+              {t(b, i)}
             </A>
           ))}
         </nav>
@@ -103,27 +104,6 @@ function Contents() {
           {b === 41 && contacts(b)}
           <nav aria-label="Страницы">
             <A to={url(b, 7)}>{t(b, 7)}</A>
-            {data.routes
-              .filter(
-                (r) =>
-                  !['/corporate_clients', '/old'].includes(r.path) &&
-                  !r.path.endsWith('.html'),
-              )
-              .map((r) => (
-                <A key={r.path} to={r.path}>
-                  {r.title}
-                </A>
-              ))}
-            <details>
-              <summary>Архив</summary>
-              {data.routes
-                .filter((r) => r.path === '/old' || r.path.endsWith('.html'))
-                .map((r) => (
-                  <A key={r.path} to={r.path}>
-                    {r.path}
-                  </A>
-                ))}
-            </details>
           </nav>
         </div>
       </div>
@@ -162,9 +142,6 @@ function Contents() {
                 if ((e.target as Element).closest('a')) setOpen(false)
               }}
             >
-              <div className="mono contentsTitle">
-                Павел Фельдман / Содержание
-              </div>
               {navigation(41)}
               {navigation(42)}
             </motion.div>
@@ -213,7 +190,7 @@ function Footer() {
         )}
         <div className="tech">
           <a href="#" className="mono">
-            Наверх <ArrowUp size={16} />
+            <ArrowUp aria-label="Наверх" size={16} />
           </a>
           <StudioCredit project="feldman" theme="dark" />
         </div>
@@ -223,33 +200,26 @@ function Footer() {
 }
 const forms = [52, 55, 57, 59, 61, 63]
 export function Shell() {
-  const { hash } = useLocation()
+  const { hash, pathname } = useLocation()
   const navigate = useNavigate()
   const form = forms.find((n) => hook(n) === hash)
   return (
     <>
       <ScrollToTop />
-      <Contents />
       <Routes>
-        <Route path="/" element={<Home />} />
-        {data.routes.map(({ path, title }) => (
-          <Route
-            key={path}
-            path={path}
-            element={
-              <main className="wrap stub">
-                <div className="mono">F-P.SU / {path.slice(1)}</div>
-                <h1>{title}</h1>
-                <a className="btn" href={'https://f-p.su' + path}>
-                  Открыть на f-p.su <ArrowUpRight />
-                </a>
-              </main>
-            }
-          />
-        ))}
+        <Route
+          path="/"
+          element={
+            <>
+              <Contents />
+              <Home />
+              <Footer />
+            </>
+          }
+        />
+        {inside}
       </Routes>
-      <Footer />
-      {form !== undefined && (
+      {pathname === '/' && form !== undefined && (
         <Suspense fallback={null}>
           <Booking
             key={form}
