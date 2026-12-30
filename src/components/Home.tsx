@@ -276,7 +276,7 @@ function Education() {
         if (Math.abs(d) > 55) change(Math.sign(d))
       }}
     >
-      <Photo n={47 + i} alt={'Документ об образовании ' + (i + 1)} wide />
+      <Photo key={i} n={47 + i} alt={'Документ об образовании ' + (i + 1)} wide />
     </div>
   )
   return (

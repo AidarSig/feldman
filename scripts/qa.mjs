@@ -209,9 +209,20 @@ try {
       await p.waitForTimeout(420)
       await p.screenshot({ path: dir + '/' + name + '-menu.png' })
       await check()
+      // A scan and its thumbnail may pick different sources at the next layout.
+      async function settleImages() {
+        await p.evaluate(async () => {
+          await new Promise((resolve) =>
+            requestAnimationFrame(() => requestAnimationFrame(resolve)),
+          )
+          await Promise.all([...document.images].map((img) => img.decode()))
+        })
+      }
       await p.setViewportSize({ width: mobile ? 1440 : 390, height })
+      await settleImages()
       await check()
       await p.setViewportSize({ width, height })
+      await settleImages()
       await p.keyboard.press('Escape')
       await p.waitForSelector('.contentsDialog', { state: 'detached' })
       await p.emulateMedia({ reducedMotion: 'reduce' })
@@ -251,7 +262,7 @@ try {
       await p.locator('.filters button').first().click()
       for (const testWidth of [width, mobile ? 1440 : 390]) {
         await p.setViewportSize({ width: testWidth, height })
-        await p.locator('.scan img').evaluate((img) => img.decode())
+        await settleImages()
         for (const i of [0, 1]) {
           const isPhone = testWidth === 390
           if (isPhone) {
@@ -270,7 +281,7 @@ try {
         }
       }
       await p.setViewportSize({ width, height })
-      await p.locator('.scan img').evaluate((img) => img.decode())
+      await settleImages()
       await p.locator('.screen button').click()
       await p.waitForFunction(
         () => document.querySelector('video').currentTime > 0.3,
