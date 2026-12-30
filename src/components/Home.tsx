@@ -1,4 +1,4 @@
-import { useRef, useState, type ReactNode } from 'react'
+import { useLayoutEffect, useRef, useState, type ReactNode } from 'react'
 import { Services } from './Services'
 import { Reviews } from './Reviews'
 import { ArrowUpRight, ArrowLeft, ArrowRight, Play, Expand } from 'lucide-react'
@@ -28,8 +28,39 @@ function folio(n: string, s: ReactNode) {
 
 function Cover() {
   const portrait = asset('images/cover.png')
+  const coverRef = useRef<HTMLElement>(null)
+  const headingRef = useRef<HTMLHeadingElement>(null)
+
+  useLayoutEffect(() => {
+    const cover = coverRef.current!
+    const heading = headingRef.current!
+    const text = heading.querySelector<HTMLElement>('[data-copy]')!
+    let disposed = false
+
+    const fit = () => {
+      if (disposed || heading.getBoundingClientRect().width === 0) return
+      const measuredWidth = text.getBoundingClientRect().width
+      if (measuredWidth === 0) return
+      const currentSize = parseFloat(getComputedStyle(heading).fontSize)
+      const fittedSize =
+        (currentSize * heading.getBoundingClientRect().width * 0.995) /
+        measuredWidth
+      cover.style.setProperty('--mast', fittedSize + 'px')
+    }
+
+    const observer = new ResizeObserver(fit)
+    observer.observe(heading)
+    fit()
+    void document.fonts.ready.then(fit)
+    document.fonts.addEventListener('loadingdone', fit)
+    return () => {
+      disposed = true
+      observer.disconnect()
+      document.fonts.removeEventListener('loadingdone', fit)
+    }
+  }, [])
   return (
-    <section className="cover ink">
+    <section className="cover ink" ref={coverRef}>
       <img
         className="coverTexture"
         src={asset('images/hero-logo-bg.webp')}
@@ -39,21 +70,7 @@ function Cover() {
       />
       <div className="coverArt">
         <div className="studioBeams" aria-hidden="true" />
-        <h1>
-          {t(0, 0, (str) => (
-            <svg width="100%" height="100%" aria-label={str}>
-              <text
-                x="0"
-                y=".86em"
-                textLength="100%"
-                lengthAdjust="spacingAndGlyphs"
-                fill="currentColor"
-              >
-                {str}
-              </text>
-            </svg>
-          ))}
-        </h1>
+        <h1 ref={headingRef}>{t(0)}</h1>
         {['left', 'right'].map((side) => (
           <img
             key={side}

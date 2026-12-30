@@ -728,7 +728,7 @@ dialog::backdrop {
 }
 /* Обложка */
 .cover {
-  --mast: min(320px, max(14.4vw, calc(48px + 8vw)));
+  --mast: 100px;
   --mast-top: 84px;
   --mast-edge: clamp(8px, 1vw, 16px);
   --edge: clamp(28px, 3vw, 60px);
@@ -833,13 +833,19 @@ dialog::backdrop {
   z-index: 10;
   top: var(--mast-top);
   left: var(--mast-edge);
-  right: var(--mast-edge);
+  width: calc(100% - 2 * var(--mast-edge));
+  max-width: none;
+  white-space: nowrap;
+  text-align: center;
   height: 0.86em;
   font: 700 var(--mast)/0.86 var(--display);
   letter-spacing: -0.015em;
 }
-.cover h1 svg {
-  overflow: visible;
+.cover h1 [data-copy] {
+  display: inline-block;
+  width: max-content;
+  max-width: none;
+  white-space: nowrap;
 }
 .portrait {
   position: absolute;
@@ -1434,7 +1440,6 @@ blockquote {
     min-height: 0;
     max-height: none;
     --edge: 20px;
-    --mast: min(320px, max(14.4vw, calc(48px + 8vw)));
   }
   .coverArt {
     --beam-angle: 33deg;
