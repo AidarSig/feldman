@@ -335,3 +335,34 @@
     position: static;
   }
 }
+
+/* Keep the subject in frame when the cover reaches its maximum height. */
+.companyPortrait img {
+  object-position: 66% 15%;
+}
+.companyRate a,
+.companyOrder a {
+  scroll-margin-block: 84px 24px;
+}
+@media (min-width: 761px) and (max-width: 1060px) {
+  .companyPackages > div {
+    align-items: start;
+    row-gap: 16px;
+  }
+}
+@media (min-width: 761px) and (max-width: 920px) {
+  .companyRates > div {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 18px;
+    padding-block: 32px;
+  }
+  .companyRates h2 {
+    grid-column: 1 / -1;
+    max-width: 44ch;
+  }
+}
+@media (max-width: 760px) {
+  .companyIllustration {
+    max-height: min(112vw, 560px);
+  }
+}
