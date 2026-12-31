@@ -84,6 +84,8 @@ function contacts(b = 41) {
 }
 function Contents() {
   const [open, setOpen] = useState(false)
+  const { key } = useLocation()
+  useEffect(() => setOpen(false), [key])
   const [scrolled, setScrolled] = useState(false)
   const reduce = useReducedMotion()
   useEffect(() => {
@@ -220,12 +222,12 @@ export function Shell() {
   return (
     <>
       <ScrollToTop />
+      <Contents />
       <Routes>
         <Route
           path="/"
           element={
             <>
-              <Contents />
               <Home />
               <Footer />
             </>

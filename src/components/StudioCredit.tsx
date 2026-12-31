@@ -1,4 +1,4 @@
-import { useEffect, useId } from 'react'
+import { useEffect } from 'react'
 import '@fontsource/jetbrains-mono/latin-400.css'
 import styles from './StudioCredit.module.css'
 
@@ -11,7 +11,6 @@ export interface StudioCreditProps {
 let logged = false
 
 export function StudioCredit({ project, theme = 'dark', className = '' }: StudioCreditProps) {
-  const tooltipId = useId()
   const href = `https://axoloti.ru/?utm_source=client_site&utm_medium=footer&utm_campaign=${encodeURIComponent(project)}`
 
   useEffect(() => {
@@ -33,14 +32,10 @@ export function StudioCredit({ project, theme = 'dark', className = '' }: Studio
       target="_blank"
       rel="noopener noreferrer"
       aria-label="Сайт разработан в студии axoloti.ru"
-      aria-describedby={tooltipId}
     >
       <span className={styles.dot} aria-hidden="true" />
       DESIGN BY AXOLOTI.RU
       <span className={styles.arrow} aria-hidden="true">↗</span>
-      <span id={tooltipId} role="tooltip" className={styles.tooltip}>
-        Спроектировали и собрали в axoloti.ru — веб-дизайн и ИИ-интеграции
-      </span>
     </a>
   )
 }

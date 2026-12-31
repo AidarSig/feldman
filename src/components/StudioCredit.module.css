@@ -31,31 +31,6 @@
   transition: transform 200ms;
 }
 
-.tooltip {
-  position: absolute;
-  z-index: 1;
-  bottom: calc(100% + 13px);
-  right: 0;
-  width: 100%;
-  max-width: min(240px, calc(100vw - 24px));
-  padding: 10px 12px;
-  border: 1px solid rgba(230, 83, 66, 0.45);
-  border-radius: 0;
-  background: #18181B;
-  color: #fff;
-  font: 400 13px/18px 'Golos Text', sans-serif;
-  letter-spacing: normal;
-  text-transform: none;
-  text-align: left;
-  text-wrap: balance;
-  overflow-wrap: anywhere;
-  visibility: hidden;
-  opacity: 0;
-  transform: translateY(4px);
-  pointer-events: none;
-  transition: opacity 200ms, transform 200ms, visibility 0s 200ms;
-}
-
 .credit:focus-visible {
   --credit-active: #E65342;
   --arrow-offset: translate(2px, -2px);
@@ -83,24 +58,8 @@
   outline-offset: 3px;
 }
 
-@media (hover: hover) {
-  .credit:hover .tooltip {
-    visibility: visible;
-    opacity: 1;
-    transform: none;
-    transition-delay: 180ms;
-  }
-}
-
-.credit:focus-visible .tooltip {
-  visibility: visible;
-  opacity: 1;
-  transform: none;
-  transition-delay: 180ms;
-}
-
 @media (prefers-reduced-motion: reduce) {
-  .credit, .dot, .arrow, .tooltip {
+  .credit, .dot, .arrow {
     transition: none;
   }
 }

@@ -1,0 +1,31 @@
+.directory .trackColumn {
+  scroll-margin-top: 24px;
+}
+.directory .trackMore {
+  width: 100%;
+  text-align: left;
+}
+.directory .trackMore svg {
+  transition: transform 180ms ease;
+}
+.directory .trackMore:hover svg {
+  color: #a45b00;
+  transform: none;
+}
+.directory .trackMore[aria-expanded='true'] svg {
+  transform: rotate(45deg);
+}
+@media (min-width: 761px) {
+  .directory .trackPair:has([aria-expanded='true']) .trackColumn {
+    display: flex;
+    grid-row: auto;
+    align-self: start;
+  }
+  .directory
+    .trackPair:has([aria-expanded='true'])
+    .trackColumn:has([aria-expanded='false']) {
+    position: sticky;
+    top: 24px;
+    border-bottom: var(--line);
+  }
+}

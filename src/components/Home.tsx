@@ -1,4 +1,5 @@
 import { useLayoutEffect, useRef, useState } from 'react'
+import { ProgramArt } from './ProgramArt'
 import { Services } from './Services'
 import { Reviews } from './Reviews'
 import { ArrowUpRight, ArrowLeft, ArrowRight, Play, Expand } from 'lucide-react'
@@ -331,6 +332,7 @@ function Courses() {
             <h2>
               <A to={url(25, 1)}>{t(25)}</A>
             </h2>
+            <ProgramArt scene="dialogue" />
             {action(25, 4, 1, 'btn')}
           </div>
           <div className="read">

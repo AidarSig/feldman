@@ -59,14 +59,6 @@
   gap: 6px;
   font-size: 16px;
 }
-.sourceMenu {
-  padding: 0;
-}
-.sourceMenu .sourceNav {
-  display: grid;
-  font: 500 clamp(23px, 2.4vw, 38px)/1.2 var(--display);
-  text-transform: uppercase;
-}
 .sourcePage + footer {
   padding-block: 24px;
 }
@@ -128,10 +120,6 @@
   object-fit: contain;
   justify-self: center;
 }
-.sourceMenu .desktop {
-  display: block;
-}
-.sourceMenu .sourceNav a,
 .sourcePage + footer .sourceNav a {
   display: inline-flex;
   align-items: center;
@@ -216,11 +204,6 @@
 }
 .legalBody [open] summary svg:last-child {
   transform: rotate(45deg);
-}
-@media (max-width: 960px) {
-  .contentsDialog .sourceMenu .desktop {
-    display: none;
-  }
 }
 @media (max-width: 760px) {
   .sourcePage .ink {

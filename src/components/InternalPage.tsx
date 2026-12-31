@@ -15,7 +15,7 @@ import {
 import type { Block, Page } from '../data/site'
 import { A, LegalLinks, Photo } from './content'
 import { Booking } from './Booking'
-import { Modal } from './Modal'
+import { ProgramArt } from './ProgramArt'
 import { StudioCredit } from './StudioCredit'
 import './internal.css'
 import { CorporatePage } from './CorporatePage'
@@ -38,7 +38,6 @@ const titles: Record<string, number> = {
 // Zero Block stores absolutely positioned elements in paint order.
 const readingOrder: Record<string, number[]> = {
   'old.0': [10, 16, 4, 6, 5, 8, 7, 9, 1, 0, 3, 2, 20, 21],
-  'cours_e.1': [18, 0],
   'courses.1': [0, 2, 1],
 }
 // A price row keeps current and historical amounts next to its own action.
@@ -261,7 +260,6 @@ function LegalDocument({
 export function InternalPage({ page }: { page: Page }) {
   const { hash, key } = useLocation()
   const navigate = useNavigate()
-  const [menu, setMenu] = useState(false)
   const [cookie, showCookie] = useState(
     () => localStorage.getItem('cookie') !== 'ok',
   )
@@ -272,7 +270,7 @@ export function InternalPage({ page }: { page: Page }) {
   const title = titles[slug] ?? 0
   const legal = first.type === '106'
   const footer = records.find((r) => r.type === '981')
-  const menus = records.filter((r) => r.type === '450')
+  const program = ['cours_e', 'courses', 'podrobnee'].includes(slug)
   const forms = records.filter((r) => r.type === '702')
   const bill = records.find((r) => r.type === '782')
   const anchors = records.filter((r) => r.type === '215')
@@ -287,7 +285,6 @@ export function InternalPage({ page }: { page: Page }) {
   const closing = () =>
     navigate('/' + slug, { replace: true, state: { keepScroll: true } })
   useEffect(() => {
-    setMenu(false)
     if (!fragment) return
     const target = document.getElementById(fragment.slice(1))
     if (target instanceof HTMLDetailsElement) target.open = true
@@ -350,24 +347,12 @@ export function InternalPage({ page }: { page: Page }) {
     )
   }
   function navigation(r: RecordBlock) {
-    const split =
-      r.type === '450'
-        ? r.parts.filter((p) => p.tag === 'a' && p.text && /\S/u.test(p.text))
-            .length
-        : r.text.length
     return (
       <nav className="sourceNav">
         {r.text.map((_, i) => (
-          <div key={i}>
-            {link(
-              i < split
-                ? r.links[i]
-                : r.links[i - r.text.length + r.links.length],
-              r.label(i),
-            )}
-          </div>
+          <div key={i}>{link(r.links[i], r.label(i))}</div>
         ))}
-        {icons(r.links.slice(split, r.links.length - r.text.length + split))}
+        {icons(r.links.slice(r.text.length))}
       </nav>
     )
   }
@@ -391,6 +376,21 @@ export function InternalPage({ page }: { page: Page }) {
     if (legacy && type === '215')
       return <div key={id} id={legacyAnchors[anchors.indexOf(r)]} />
     if (!text.length) return null
+    if (slug === 'cours_e' && b === 1)
+      return (
+        <section key={id} id={id} className="sourceSection programTopics">
+          <div>
+            <h2>{label(18)}</h2>
+            <p>{label(0)}</p>
+            <ProgramArt scene="bridge" />
+          </div>
+          <ol>
+            {text.slice(1, 18).map((_, i) => (
+              <li key={i}>{label(i + 1)}</li>
+            ))}
+          </ol>
+        </section>
+      )
     let rows = paragraphs(r)
     if (legacy && b === 1)
       rows = rows.filter((row) => text[row.i] !== 'отношений')
@@ -490,8 +490,7 @@ export function InternalPage({ page }: { page: Page }) {
             'Курс по психологии отношений',
           ].includes(text[row.i])) ||
           (['podrobnee', 'courses', 'old'].includes(slug) &&
-            text[row.i] === 'Отзывы') ||
-          (slug === 'cours_e' && b === 1 && row.i === 18))
+            text[row.i] === 'Отзывы'))
       )
         return <h2 key={row.i}>{content}</h2>
       const reviewer =
@@ -541,7 +540,7 @@ export function InternalPage({ page }: { page: Page }) {
           'sourceSection' +
           (portrait
             ? ' withPortrait'
-            : r === first && ['podrobnee', 'courses', 'cours_e'].includes(slug)
+            : r === first && program
               ? ' sourceIntro'
               : '')
         }
@@ -563,43 +562,6 @@ export function InternalPage({ page }: { page: Page }) {
   }
   return (
     <>
-      {menus.length > 0 && (
-        <button
-          className="hamb solid"
-          aria-label="Меню"
-          aria-expanded={menu}
-          onClick={() => setMenu(true)}
-        >
-          <i />
-          <i />
-          <i />
-        </button>
-      )}
-      {menu && (
-        <Modal
-          label="Меню"
-          menu
-          kind="contentsDialog ink"
-          close={() => setMenu(false)}
-        >
-          <div
-            className="wrap sourceMenu"
-            onClick={(e) => {
-              if ((e.target as Element).closest('a')) setMenu(false)
-            }}
-          >
-            {menus.map((r, i) => (
-              <div
-                key={r.id}
-                className={menus.length === 1 ? '' : i ? 'mobile' : 'desktop'}
-              >
-                {navigation(r)}
-              </div>
-            ))}
-            <LegalLinks />
-          </div>
-        </Modal>
-      )}
       <main className="sourcePage">
         {slug === 'corporate_clients' ? (
           <CorporatePage
@@ -615,7 +577,14 @@ export function InternalPage({ page }: { page: Page }) {
                 <Link to="/" aria-label="Главная">
                   <House />
                 </Link>
-                <h1>{first.label(title)}</h1>
+                {program ? (
+                  <div className="programHero">
+                    <h1>{first.label(title)}</h1>
+                    <ProgramArt scene="dialogue" priority />
+                  </div>
+                ) : (
+                  <h1>{first.label(title)}</h1>
+                )}
               </div>
             </div>
             {legal ? (

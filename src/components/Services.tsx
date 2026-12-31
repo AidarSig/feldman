@@ -1,16 +1,9 @@
 import { useEffect, useState } from 'react'
 import { useLocation } from 'react-router-dom'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
-import {
-  Plus,
-  ArrowUpRight,
-  List,
-  MessagesSquare,
-  ClipboardList,
-  Clock,
-} from 'lucide-react'
+import { Plus, List, MessagesSquare, ClipboardList, Clock } from 'lucide-react'
 import { action, t, copy, list, prose, url, hook } from './content'
-import { Modal } from './Modal'
+import './tracks.css'
 
 const groups = [List, MessagesSquare, ClipboardList, Clock]
 const labels = ['Все услуги', copy[5][3], copy[8][3], copy[52][0]]
@@ -86,10 +79,7 @@ function Ledger() {
                 <Plus size={19} />
               </button>
             </h3>
-            <div className="price">
-              {t(b, price)}
-              {i === 1 || i === 2 ? <del>{t(b, price + 1)}</del> : null}
-            </div>
+            <div className="price">{t(b, price)}</div>
             {action(i === 4 ? 12 : b, button, link, 'btn outline')}
           </div>
           <AnimatePresence>
@@ -126,40 +116,50 @@ function Ledger() {
 
 function Tracks() {
   const [selected, select] = useState(0)
-  const [reader, show] = useState<number | null>(null)
-  const { hash } = useLocation()
+  const [expanded, setExpanded] = useState([false, false])
+  const { hash, key } = useLocation()
   const reduce = useReducedMotion()
   useEffect(() => {
-    for (const i of [0, 1]) {
-      const record = 46 + i * 2
-      if (hash === hook(record)) {
-        select(i)
-        show(record + Number(matchMedia('(max-width:760px)').matches))
-      }
-    }
-  }, [hash])
+    const index = [hook(46), hook(48)].indexOf(hash)
+    if (index < 0) return
+    select(index)
+    setExpanded([index === 0, index === 1])
+    document.getElementById('popup:infoblock')?.scrollIntoView()
+  }, [hash, key])
   function track(i: number, phone = false) {
     const b = 46 + i * 2 + Number(phone)
+    const open = expanded[i]
+    const id = 'topics-' + b
+    const start = i * 9 + 1
     return (
       <article className={'trackColumn side' + i} key={i}>
         <div className="trackTitle">
-          <h3>{t(10, 9 * i)}</h3>
+          <h3>{t(10, i * 9)}</h3>
         </div>
-        <div className="trackItems">
-          {list(10, i * 9 + 1, i * 9 + 9)}
-          {list(b, 9)}
+        <div className="trackItems" id={id}>
+          {list(10, start, start + (open ? 8 : 4))}
+          {open && list(b, 9)}
         </div>
-        <a
+        <button
+          type="button"
           className="trackMore"
-          href={hook(b)}
-          onClick={(e) => {
-            e.preventDefault()
-            show(b)
+          aria-controls={id}
+          aria-expanded={open}
+          onClick={(event) => {
+            const column = event.currentTarget.closest('article')!
+            setExpanded((values) =>
+              values.map((value, j) => (i === j ? !value : value)),
+            )
+            if (open)
+              requestAnimationFrame(() => {
+                if (column.getBoundingClientRect().top < 0)
+                  column.scrollIntoView({ block: 'start' })
+              })
           }}
         >
-          {t(10, 18 + i)}
-          <ArrowUpRight size={20} />
-        </a>
+          {open ? 'Свернуть' : t(10, 18 + i)}
+          <Plus size={20} aria-hidden />
+        </button>
       </article>
     )
   }
@@ -197,12 +197,6 @@ function Tracks() {
           </motion.div>
         </AnimatePresence>
       </div>
-      {reader !== null && (
-        <Modal kind="reader" label={copy[reader][0]} close={() => show(null)}>
-          <h2>{t(reader)}</h2>
-          {list(reader, 1)}
-        </Modal>
-      )}
     </section>
   )
 }
