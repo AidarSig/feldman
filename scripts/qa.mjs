@@ -56,7 +56,9 @@ try {
         if (
           id.startsWith('1.') ||
           id.startsWith('45.') ||
-          ['0.15', '2.2', '50.0'].includes(id)
+          // Superseded prices and repeated popup intros are no longer rendered.
+          /^(46|47|48|49)\.[0-8]$/.test(id) ||
+          ['0.15', '2.2', '7.6', '7.10', '50.0'].includes(id)
         )
           expected.delete(id)
       }
@@ -77,6 +79,16 @@ try {
         contents.links.forEach((x) => links.add(x))
       }
       await p.goto(url, { waitUntil: 'networkidle' })
+      await expect(
+        p.locator('.ledger del, footer [role="tooltip"]'),
+      ).toHaveCount(0)
+      await expect(p.locator('.entry .price').nth(1)).toHaveText(
+        expected.get('7.5'),
+      )
+      await expect(p.locator('.entry .price').nth(2)).toHaveText(
+        expected.get('7.9'),
+      )
+      await expect(p.locator('.program .programArt')).toBeVisible()
       const lead = p.locator('.ledgerIntro p').nth(2)
       expect(await lead.textContent()).toBe(
         expected.get('5.4') + expected.get('5.5'),
@@ -122,6 +134,10 @@ try {
       ).routes) {
         await p.goto(url + path.slice(1))
         await expect(p.locator('main h1')).toBeVisible()
+        if (path === '/cours_e') {
+          await expect(p.locator('.programArt')).toHaveCount(2)
+          await expect(p.locator('.programTopics li')).toHaveCount(17)
+        }
         await p.evaluate(() => document.fonts.ready)
         if (
           await p.evaluate(
@@ -289,12 +305,23 @@ try {
           const track = isPhone
             ? '.directory .mobile .side' + i
             : '.trackPair .side' + i
-          await expect(p.locator(track + ' li')).toHaveCount(i === 0 ? 29 : 20)
+          const more = p.locator(track + ' .trackMore')
+          const items = p.locator(track + ' li')
+          await expect(items).toHaveCount(4)
+          await expect(more).toHaveAttribute('aria-expanded', 'false')
           await check()
-          await p.locator(track + ' .trackMore').click()
-          await expect(p.locator('.reader')).toBeVisible()
+          await more.click()
+          await expect(more).toHaveText('Свернуть')
+          await expect(more).toHaveAttribute('aria-expanded', 'true')
+          const original = raw[46 + i * 2 + Number(isPhone)].parts
+            .map((part) => part.text?.trim())
+            .filter(Boolean)
+            .slice(1)
+          await expect(items).toHaveText(original)
           await check()
-          await p.keyboard.press('Escape')
+          await more.press('Enter')
+          await expect(items).toHaveCount(4)
+          await expect(more).toHaveAttribute('aria-expanded', 'false')
         }
       }
       await p.setViewportSize({ width, height })
@@ -390,6 +417,14 @@ try {
         null,
         { timeout: 30000 },
       )
+      // Existing bookmarks now expand the relevant list inline.
+      for (const [i, hash] of raw[10].links.slice(1).entries()) {
+        await p.goto(url + hash)
+        const track =
+          (mobile ? '.directory .mobile' : '.trackPair') + ' .side' + i
+        await expect(p.locator(track + ' li')).toHaveCount(i ? 20 : 29)
+        links.add(hash)
+      }
       const report = {
         width,
         height: h,

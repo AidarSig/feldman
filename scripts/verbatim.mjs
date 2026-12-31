@@ -97,6 +97,21 @@ try {
           ),
         })
       })
+      async function menuLinks() {
+        await p.locator('.hamb').click()
+        await p.waitForSelector('dialog.contentsDialog[open]')
+        const links = await p
+          .locator('.contentsDialog a:visible')
+          .evaluateAll((nodes) =>
+            nodes.map((a) => [a.textContent, a.getAttribute('href')]),
+          )
+        await p.keyboard.press('Escape')
+        await p.waitForSelector('dialog', { state: 'detached' })
+        return links
+      }
+      await p.goto(base)
+      const sharedMenu = await menuLinks()
+      assert(sharedMenu.length > 0)
       for (const [slug, records] of Object.entries(live)) {
         if (slug === 'home') continue // scripts/qa.mjs handles the interactive home page.
         const expected = new Map()
@@ -107,6 +122,12 @@ try {
             .filter((x) => x.trim())
             .forEach((value, i) => expected.set(b + '.' + i, value)),
         )
+        // Every route uses the home menu. Compare its visible links separately.
+        raw[slug].blocks.slice(1).forEach((record, b) => {
+          if (record.type === '450')
+            for (const id of expected.keys())
+              if (id.startsWith(b + '.')) expected.delete(id)
+        })
         // Zero Blocks outside the artboard and unlinked popups on archive copies.
         const archive = /^page(114859546|58751395|58758929)\.html$/.test(slug)
         if (archive) {
@@ -182,16 +203,7 @@ try {
           await inspect()
           await p.setViewportSize({ width, height: width === 390 ? 844 : 1000 })
         }
-        if (await p.locator('.hamb').count()) {
-          await p.locator('.hamb').click()
-          await p.waitForSelector('dialog[open]')
-          for (const w of [width, width === 390 ? 1440 : 390, width]) {
-            await p.setViewportSize({ width: w, height: 844 })
-            await inspect()
-          }
-          await p.keyboard.press('Escape')
-          await p.waitForSelector('dialog', { state: 'detached' })
-        }
+        assert.deepEqual(await menuLinks(), sharedMenu, slug)
         for (const b of raw[slug].blocks.filter((b) => b.type === '702')) {
           const hook = b.parts.find((p) => p.attrs?.['data-tooltip-hook'])
             .attrs['data-tooltip-hook']
