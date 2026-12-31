@@ -6,14 +6,10 @@
   padding: 32px 0 56px;
 }
 .sourcePage h1 {
-  margin-top: 48px;
   max-width: 24ch;
-  font-size: clamp(34px, 5.4vw, 82px);
 }
 .sourceBody {
   padding: 20px 0 80px;
-  font-size: clamp(17px, 1.42vw, 21px);
-  line-height: 1.65;
 }
 .sourceSection,
 .sourceFold {
@@ -36,7 +32,6 @@
   font-size: clamp(26px, 3vw, 42px);
 }
 .sourceFold summary {
-  display: block;
   font-weight: 600;
 }
 .sourceFold[open] summary svg {
@@ -65,7 +60,7 @@
   font-size: 16px;
 }
 .sourceMenu {
-  padding: 90px 0 40px;
+  padding: 0;
 }
 .sourceMenu .sourceNav {
   display: grid;
@@ -132,9 +127,6 @@
   max-height: 560px;
   object-fit: contain;
   justify-self: center;
-}
-.sourceMenu {
-  padding-block: 0;
 }
 .sourceMenu .desktop {
   display: block;
@@ -271,4 +263,116 @@
     max-height: 400px;
     margin: auto;
   }
+}
+
+.sourceSection .sourceFold {
+  padding: 8px 0;
+  max-width: 62ch;
+  scroll-margin-top: 40px;
+  border-top: var(--line);
+  border-bottom: 0;
+}
+.sourceSection .sourceFold summary {
+  gap: 16px;
+  justify-content: space-between;
+}
+.sourceSection .sourceFold h3 {
+  margin: 20px 0;
+}
+.sourceSection .sourceFold > div {
+  padding: 0 0 10px 20px;
+  border-left: 2px solid var(--amber);
+}
+.sourceSection .sourceFold summary:hover {
+  text-decoration: underline;
+  text-decoration-color: var(--amber);
+  text-underline-offset: 4px;
+}
+.sourceBody .sourceReviewer {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.25;
+}
+.sourceBody div > .sourceReviewer:not(:first-child) {
+  margin-top: 36px;
+}
+.sourceOffer {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) auto;
+  gap: 24px;
+  align-items: center;
+  border-bottom: var(--line);
+  padding-block: 34px;
+}
+.sourceOffer h2 {
+  margin: 0;
+}
+.sourceOffer .btn {
+  text-decoration: none;
+  min-width: 148px;
+}
+.sourceOffer .price {
+  display: flex;
+  gap: 12px 20px;
+  flex-wrap: wrap;
+  align-items: baseline;
+}
+.sourceOffer del {
+  font:
+    400 18px/1.4 'Golos Text Variable',
+    sans-serif;
+  color: var(--sub);
+}
+.sourceOffer h2 + p {
+  margin-top: 12px;
+}
+@media (min-width: 1050px) {
+  .sourceIntro > div {
+    display: grid;
+    grid-template-columns: 5fr 7fr;
+    column-gap: 6%;
+    align-items: start;
+  }
+  .sourceIntro > div > :first-child {
+    grid-area: 1 / 1 / span 6;
+    font-weight: 500;
+    font-size: clamp(22px, 1.8vw, 26px);
+    line-height: 1.45;
+  }
+  .sourceIntro > div > :nth-child(n + 2) {
+    grid-column: 2;
+  }
+  .sourceIntro > div > p:nth-child(2) {
+    margin-top: 0;
+  }
+}
+@media (max-width: 900px) {
+  .sourceOffer {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 16px;
+  }
+  .sourceOffer > div:first-child {
+    grid-column: 1/-1;
+  }
+  .sourceOffer .btn {
+    min-width: 108px;
+    padding-inline: 14px;
+  }
+  .sourceOffer .price {
+    font-size: 27px;
+    line-height: 1.2;
+    gap: 6px;
+  }
+  .sourceOffer .price del {
+    font-size: 16px;
+  }
+}
+
+.legalBody article a {
+  text-decoration: underline;
+  text-decoration-color: #9c6400;
+  text-underline-offset: 3px;
+}
+.legalBody article a:hover {
+  background: var(--amber);
 }

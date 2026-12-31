@@ -38,15 +38,36 @@ const titles: Record<string, number> = {
 // Zero Block stores absolutely positioned elements in paint order.
 const readingOrder: Record<string, number[]> = {
   'old.0': [10, 16, 4, 6, 5, 8, 7, 9, 1, 0, 3, 2, 20, 21],
-  'corporate_clients.1': [9, 10, 13, 7, 1, 0],
+  'corporate_clients.1': [9, 10, 11, 12, 13, 7, 8, 1, 2, 3, 4, 5, 6, 0],
   'corporate_clients.2': [1, 0, 2, 3],
   'corporate_clients.3': [0, 2, 1, 5, 4, 3, 10, 6, 7, 8, 9],
   'corporate_clients.4': [1, 2, 0, 7, 8, 10, 12, 11, 13, 17, 16, 15],
   'cours_e.1': [18, 0],
-  'cours_e.2': [0, 2, 8, 1, 3, 4, 7, 6, 5],
   'courses.1': [0, 2, 1],
-  'courses.3': [0, 3, 2, 1, 9, 10, 12, 13, 11, 4, 5, 6, 7, 8],
 }
+// A price row keeps current and historical amounts next to its own action.
+type Offer = {
+  name: number
+  extra?: number
+  current: number
+  previous?: number
+  action: number
+}
+const packages: Offer[] = [
+  { name: 0, current: 2, action: 1 },
+  { name: 3, current: 5, previous: 6, action: 4 },
+  { name: 7, current: 9, previous: 10, action: 8 },
+]
+const courses: Offer[] = [
+  { name: 0, extra: 3, current: 2, action: 1 },
+  { name: 9, extra: 10, current: 12, previous: 13, action: 11 },
+  { name: 4, extra: 5, current: 6, previous: 7, action: 8 },
+]
+const intensive: Offer[] = [
+  { name: 0, current: 8, previous: 2, action: 1 },
+  { name: 3, extra: 4, current: 6, previous: 7, action: 5 },
+]
+
 function indexBlock(block: Block, b: number) {
   const text = block.parts.flatMap((p) =>
     p.text && /\S/u.test(p.text) ? [p.text] : [],
@@ -62,7 +83,6 @@ type Row = {
   i: number
   items: ReactNode[]
   list: boolean
-  bold: boolean
   href?: string
   element: string
 }
@@ -97,9 +117,11 @@ function paragraphs(block: RecordBlock) {
         items: [],
         element,
         list: list || tag === 'li',
-        bold: tag === 'strong',
+        // The archived method description has one inline link after two lines of prose.
         href:
-          element && block.type === '396'
+          element &&
+          block.type === '396' &&
+          (block.id !== 'rec534298381' || tag === 'a')
             ? block.parts.find((p) => p.element === element && p.attrs?.href)
                 ?.attrs?.href
             : undefined,
@@ -150,6 +172,33 @@ function published(records: RecordBlock[], mobile: boolean) {
     const variants = records.filter((other) => other.hook === r.hook)
     return r === variants[mobile ? variants.length - 1 : 0]
   })
+}
+
+// Keep the printed address in the agreement even when its destination is local.
+function documentLine(text: string) {
+  return text
+    .split(
+      /(https?:\/\/f-p\.su\/(?:privacy)?|f-p\.su|Согласием на обработку персональных данных|paul\.feldman@bk\.ru)/u,
+    )
+    .map((part, i) => {
+      if (i % 2 === 0) return part
+      if (part.includes('@'))
+        return (
+          <a key={i} href={'mailto:' + part}>
+            {part}
+          </a>
+        )
+      const to = part.endsWith('/privacy')
+        ? '/privacy'
+        : part.startsWith('Согласием')
+          ? '/agreement'
+          : '/'
+      return (
+        <Link key={i} to={to}>
+          {part}
+        </Link>
+      )
+    })
 }
 
 function LegalDocument({
@@ -204,7 +253,7 @@ function LegalDocument({
             )
           return (
             <p key={i} className={line.startsWith('— ') ? 'clause' : undefined}>
-              {record.label(i)}
+              <span data-copy={record.b + '.' + i}>{documentLine(line)}</span>
             </p>
           )
         })}
@@ -252,7 +301,6 @@ export function InternalPage({ page }: { page: Page }) {
     let local = href.replace(/^##/, '#')
     if (slug === 'corporate_clients') {
       if (local === '#popup:myformexpress') local = '#popup:myformTestCorp'
-      if (local === '#popup:infoblock') local = '#popup:infoblock356'
     }
     if (slug === 'cours_e' && local === '#rec798187268')
       local = '/podrobnee#rec798187268'
@@ -334,7 +382,7 @@ export function InternalPage({ page }: { page: Page }) {
     const { b, hook, type, id, label, text } = r
     if (type === '450' || type === '981' || type === '886' || type === '782')
       return null
-    if (type === '702') return null
+    if (type === '702' || type === '390') return null
     if (type === '331' && hook === '#playvideo')
       return (
         <section key={id} id="playvideo" className="sourceSection">
@@ -373,12 +421,84 @@ export function InternalPage({ page }: { page: Page }) {
         rows = rows.filter((row) => row !== right)
       }
     }
+    if (slug === 'corporate_clients') {
+      // A hard line break in a single Zero Block element does not start a new offer.
+      const groups: Record<number, number[][]> = {
+        1: [
+          [7, 8],
+          [11, 12],
+        ],
+        3: [[10, 11]],
+        4: [
+          [2, 3, 4, 5, 6],
+          [8, 9],
+          [13, 14],
+        ],
+      }
+      for (const [head, ...rest] of groups[b] ?? []) {
+        const firstLine = rows.find((row) => row.i === head)!
+        for (const idx of rest) {
+          const continuation = rows.find((row) => row.i === idx)!
+          firstLine.items.push(<br key={'br' + idx} />, ...continuation.items)
+        }
+        rows = rows.filter((row) => !rest.includes(row.i))
+      }
+    }
+    const offers =
+      slug === 'cours_e' && b === 2
+        ? intensive
+        : (slug === 'courses' && b === 3) || (slug === 'podrobnee' && b === 4)
+          ? courses
+          : text.length === 11 && text[0] === '1 консультация'
+            ? packages
+            : undefined
+    if (offers)
+      return (
+        <section key={id} id={id} className="sourceOffers">
+          {offers.map(({ name, extra, current, previous, action }) => (
+            <div className="sourceOffer" key={name}>
+              <div>
+                <h2>{label(name)}</h2>
+                {extra !== undefined && <p>{label(extra)}</p>}
+              </div>
+              <div className="price">
+                {label(current)}
+                {previous !== undefined && <del>{label(previous)}</del>}
+              </div>
+              {link(
+                rows.find((row) => row.i === action)!.href!,
+                label(action),
+                'btn outline',
+              )}
+            </div>
+          ))}
+        </section>
+      )
     if (order)
       rows = [
         ...order.flatMap((i) => rows.filter((row) => row.i === i)),
         ...rows.filter((row) => !order.includes(row.i)),
       ]
-    function renderRow(row: Row) {
+    function renderRow(row: Row, detail = false): ReactNode {
+      const more =
+        !detail &&
+        row.href &&
+        records.find((other) => other.type === '390' && other.hook === row.href)
+      if (more) {
+        const [heading, ...body] = paragraphs(more)
+        return (
+          <details key={row.i} className="sourceFold" id={more.hook!.slice(1)}>
+            <summary>
+              <span>{row.items}</span>
+              <Plus size={22} />
+            </summary>
+            <div>
+              <h3>{heading.items}</h3>
+              {body.map((item) => renderRow(item, true))}
+            </div>
+          </details>
+        )
+      }
       const content = row.href
         ? link(row.href, row.items, 'sourceAction')
         : row.items
@@ -389,7 +509,8 @@ export function InternalPage({ page }: { page: Page }) {
           </ul>
         )
       if (
-        (legacy &&
+        !detail &&
+        ((legacy &&
           [
             'Обо мне ',
             'Отзывы',
@@ -398,31 +519,28 @@ export function InternalPage({ page }: { page: Page }) {
             'Дипломированный специалист',
             'Курс по психологии отношений',
           ].includes(text[row.i])) ||
-        (['podrobnee', 'courses', 'old'].includes(slug) &&
-          text[row.i] === 'Отзывы') ||
-        (slug === 'corporate_clients' &&
-          ((b === 1 && [7, 9].includes(row.i)) ||
-            (b === 2 && row.i === 1) ||
-            (b === 3 && [0, 5, 10].includes(row.i)) ||
-            (b === 4 && [1, 8, 13].includes(row.i)))) ||
-        (slug === 'cours_e' && b === 1 && row.i === 18) ||
-        ((slug === 'courses' || slug === 'podrobnee') &&
-          text.length === 14 &&
-          text[0] === '1 Блок' &&
-          [0, 4, 9].includes(row.i))
+          (['podrobnee', 'courses', 'old'].includes(slug) &&
+            text[row.i] === 'Отзывы') ||
+          (slug === 'corporate_clients' &&
+            ((b === 1 && [7, 9].includes(row.i)) ||
+              (b === 2 && row.i === 1) ||
+              (b === 3 && [0, 5, 10].includes(row.i)) ||
+              (b === 4 && [1, 8, 13].includes(row.i)))) ||
+          (slug === 'cours_e' && b === 1 && row.i === 18))
       )
         return <h2 key={row.i}>{content}</h2>
-      return <p key={row.i}>{content}</p>
-    }
-    if (type === '390' && hook) {
+      const reviewer =
+        !detail &&
+        ((slug === 'courses' &&
+          b === 10 &&
+          [0, 2, 5, 8, 10, 12].includes(row.i)) ||
+          (slug === 'podrobnee' &&
+            b === 12 &&
+            [0, 3, 5, 8, 10, 12].includes(row.i)))
       return (
-        <details key={id} className="sourceFold" id={hook.slice(1)}>
-          <summary>
-            {rows[0].items}
-            <Plus size={22} />
-          </summary>
-          {rows.slice(1).map(renderRow)}
-        </details>
+        <p key={row.i} className={reviewer ? 'sourceReviewer' : undefined}>
+          {content}
+        </p>
       )
     }
     const bio = records.find(
@@ -437,7 +555,7 @@ export function InternalPage({ page }: { page: Page }) {
           id={mobile ? 'open1' : 'open'}
           className="sourceSection"
         >
-          {rows.map(renderRow)}
+          {rows.map((row) => renderRow(row))}
         </section>
       )
     const links = [...new Set(r.links)].filter(
@@ -454,7 +572,20 @@ export function InternalPage({ page }: { page: Page }) {
       <section
         key={id}
         id={id}
-        className={'sourceSection' + (portrait ? ' withPortrait' : '')}
+        className={
+          'sourceSection' +
+          (portrait
+            ? ' withPortrait'
+            : r === first &&
+                [
+                  'corporate_clients',
+                  'podrobnee',
+                  'courses',
+                  'cours_e',
+                ].includes(slug)
+              ? ' sourceIntro'
+              : '')
+        }
       >
         {portrait && (
           <Photo n={slug === 'old' ? 76 : 28} alt="Павел Фельдман" />
@@ -463,7 +594,9 @@ export function InternalPage({ page }: { page: Page }) {
           <Photo n={88} alt={text[0]} />
         )}
         <div>
-          {rows.filter((row) => r !== first || row.i !== title).map(renderRow)}
+          {rows
+            .filter((row) => r !== first || row.i !== title)
+            .map((row) => renderRow(row))}
           {icons(links)}
         </div>
       </section>
