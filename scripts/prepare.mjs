@@ -11,8 +11,17 @@ const blocks = raw.blocks.slice(1).map(({ id, links, videos, parts }) => ({
   hook: parts.find((p) => p.attrs?.['data-tooltip-hook'])?.attrs[
     'data-tooltip-hook'
   ],
-  text: parts.flatMap((p) => (p.text?.trim() ? [p.text] : [])),
+  text: parts.flatMap((p) => (p.text && /\S/u.test(p.text) ? [p.text] : [])),
 }))
+// Preserve the original record and fragment numbers for the copy audit.
+// Only the published projection is filtered. Never edit the raw snapshot.
+for (const b of [1, 45])
+  blocks[b] = { id: blocks[b].id, links: [], videos: [], text: [] }
+blocks[0].text.pop() // off-canvas search heading, already in the metadata
+blocks[2].text[2] = '' // isolated word outside the teaser
+blocks[2].links = blocks[2].links.slice(0, 1)
+blocks[2].videos = []
+blocks[50].text[0] = '' // disclosure labels belong to the interface
 const routes = map.pages.slice(1).map(({ url }) => {
   const path = new URL(url).pathname
   const page = JSON.parse(fs.readFileSync('src/data' + path + '.json'))

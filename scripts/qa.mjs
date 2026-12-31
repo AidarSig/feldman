@@ -15,7 +15,7 @@ try {
   await Promise.all(
     [1440, 390].map(async (width) => {
       const mobile = width === 390,
-        height = mobile ? 844 : 900,
+        height = mobile ? 844 : 1000,
         name = mobile ? 'mobile-390' : 'desktop-1440'
       const p = await browser.newPage({
         viewport: { width, height },
@@ -51,7 +51,20 @@ try {
         )
         expect([...expected]).toEqual([...fresh])
       }
-      const words = new Set(expected.values())
+      // Compare the entire source above before excluding the unpublished projection.
+      for (const id of expected.keys()) {
+        if (
+          id.startsWith('1.') ||
+          id.startsWith('45.') ||
+          ['0.15', '2.2', '50.0'].includes(id)
+        )
+          expected.delete(id)
+      }
+      const words = new Set([
+        ...expected.values(),
+        'Читать подробнее',
+        'Свернуть',
+      ])
       async function check() {
         const contents = await p.evaluate(visibleCopy)
         for (const value of contents.unmarked)
@@ -144,7 +157,6 @@ try {
       fs.copyFileSync(path, dir + '/full-' + name + '.png')
       for (const [key, selector] of Object.entries({
         hero: '.cover',
-        'block2-method': '#method',
         tracks: '.directory',
         express: '#express',
         about: '#obomne',
@@ -165,13 +177,18 @@ try {
           animations: 'disabled',
         })
       }
-      const gap = await p.evaluate(
-        () =>
-          document.querySelector('.methodEdge').getBoundingClientRect().top -
-          document.querySelector('.methodPortrait img').getBoundingClientRect()
-            .bottom,
-      )
-      expect(gap).toBe(0)
+      await expect(p.locator('main > section:nth-child(2)')).toHaveId('obomne')
+      await expect(p.locator('#method, [data-copy^="45."]')).toHaveCount(0)
+      await expect(
+        p.getByText('Высокоэффективный метод решения проблем'),
+      ).toHaveCount(0)
+      const disclosure = p.locator('#obomne summary')
+      await expect(disclosure).toHaveText('Читать подробнее')
+      await disclosure.press('Enter')
+      await expect(disclosure).toHaveText('Свернуть')
+      await expect(p.locator('#obomne [data-copy="50.1"]')).toBeVisible()
+      await disclosure.press('Space')
+      await expect(disclosure).toHaveText('Читать подробнее')
       await expect(
         p.locator('footer a[href*="utm_campaign=feldman"]'),
       ).toBeVisible()
@@ -382,7 +399,11 @@ try {
         mismatches: [...mismatches],
         missing: [...expected.keys()].filter((k) => !seen.has(k)),
         unseenLinks: [...new Set(raw.flatMap((b) => b.links))].filter(
-          (l) => !links.has(l),
+          (l) =>
+            !links.has(l) &&
+            ![raw[2].videos[0], '#rec1054329181', '#popup:infokurse'].includes(
+              l,
+            ),
         ),
       }
       console.log(report)

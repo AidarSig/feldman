@@ -107,7 +107,26 @@ try {
             .filter((x) => x.trim())
             .forEach((value, i) => expected.set(b + '.' + i, value)),
         )
-        const words = new Set(expected.values())
+        // Zero Blocks outside the artboard and unlinked popups on archive copies.
+        const archive = /^page(114859546|58751395|58758929)\.html$/.test(slug)
+        if (archive) {
+          expected.delete('1.2')
+          if (slug === 'page114859546.html') expected.delete('0.12')
+          raw[slug].blocks.slice(1).forEach((r, b) => {
+            if (r.type !== '390') return
+            const hook = r.parts.find((p) => p.attrs?.['data-tooltip-hook'])
+              ?.attrs['data-tooltip-hook']
+            if (['#popup:infoblock2', '#popup:infoblock69'].includes(hook)) {
+              for (const key of expected.keys())
+                if (key.startsWith(b + '.')) expected.delete(key)
+            }
+          })
+        }
+        const words = new Set([
+          ...expected.values(),
+          'Содержание',
+          ...live.home[40].filter((x) => /\S/u.test(x)).slice(7),
+        ])
         async function inspect() {
           const { parts, overflow, unmarked } = await p.evaluate(visibleCopy)
           for (const value of unmarked)
@@ -118,11 +137,23 @@ try {
             if (expected.get(id) !== value) mismatches.add(id)
           }
         }
-        await p.goto(base + slug)
+        const initial = await p.goto(base + slug)
+        assert.equal(initial.status(), 200, slug)
+        await p.waitForSelector('main h1')
+        const reload = await p.reload()
+        assert.equal(reload.status(), 200, slug)
         await p.waitForSelector('main h1')
         await p.evaluate(async () => {
           await document.fonts.ready
-          scrollTo(0, document.body.scrollHeight)
+          for (
+            let y = 0;
+            y < document.body.scrollHeight;
+            y += innerHeight * 0.85
+          ) {
+            scrollTo(0, y)
+            await new Promise((resolve) => requestAnimationFrame(resolve))
+          }
+          await Promise.all([...document.images].map((image) => image.decode()))
           scrollTo(0, 0)
         })
         await p.screenshot({
@@ -135,6 +166,22 @@ try {
             .forEach((el) => (el.open = true)),
         )
         await inspect()
+        if (archive || slug === 'old') {
+          await p.setViewportSize({
+            width: width === 390 ? 1440 : 390,
+            height: 844,
+          })
+          await p.waitForSelector(
+            width === 390 ? '#open, #rec534298380' : '#open1, #rec534298380',
+          )
+          await p.evaluate(() =>
+            document.querySelectorAll('details').forEach((el) => {
+              el.open = true
+            }),
+          )
+          await inspect()
+          await p.setViewportSize({ width, height: width === 390 ? 844 : 1000 })
+        }
         if (await p.locator('.hamb').count()) {
           await p.locator('.hamb').click()
           await p.waitForSelector('dialog[open]')
