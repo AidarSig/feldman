@@ -91,10 +91,14 @@ export function Photo({
   n,
   alt,
   wide = false,
+  priority = n === 28,
+  sizes,
 }: {
   n: number | string
   alt: string
   wide?: boolean
+  priority?: boolean
+  sizes?: string
 }) {
   const m = media.find((m) =>
     n === 'poster' ? m.kind === 'poster' : parseInt(m.file) === n,
@@ -106,21 +110,21 @@ export function Photo({
       alt={alt}
       width={m.width}
       height={m.height}
-      loading={n === 28 ? 'eager' : 'lazy'}
-      fetchPriority={n === 28 ? 'high' : 'auto'}
+      loading={priority ? 'eager' : 'lazy'}
+      fetchPriority={priority ? 'high' : 'auto'}
       srcSet={
         responsive
           ? img(n + '-sm') +
             ' 560w, ' +
             img(n) +
             ' ' +
-            Math.min(m.width, 1920) +
+            Math.min(m.width, n === 18 ? 1120 : 1920) +
             'w'
           : undefined
       }
       sizes={
         responsive
-          ? '(max-width: 760px) 100vw, ' + (wide ? '100vw' : '50vw')
+          ? (sizes ?? '(max-width: 760px) 100vw, ' + (wide ? '100vw' : '50vw'))
           : undefined
       }
     />

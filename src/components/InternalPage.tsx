@@ -18,6 +18,7 @@ import { Booking } from './Booking'
 import { Modal } from './Modal'
 import { StudioCredit } from './StudioCredit'
 import './internal.css'
+import { CorporatePage } from './CorporatePage'
 
 const legacyAnchors = [
   'konsult',
@@ -28,7 +29,6 @@ const legacyAnchors = [
   'articles',
 ]
 const titles: Record<string, number> = {
-  corporate_clients: 5,
   courses: 3,
   podrobnee: 3,
   cours_e: 3,
@@ -38,10 +38,6 @@ const titles: Record<string, number> = {
 // Zero Block stores absolutely positioned elements in paint order.
 const readingOrder: Record<string, number[]> = {
   'old.0': [10, 16, 4, 6, 5, 8, 7, 9, 1, 0, 3, 2, 20, 21],
-  'corporate_clients.1': [9, 10, 11, 12, 13, 7, 8, 1, 2, 3, 4, 5, 6, 0],
-  'corporate_clients.2': [1, 0, 2, 3],
-  'corporate_clients.3': [0, 2, 1, 5, 4, 3, 10, 6, 7, 8, 9],
-  'corporate_clients.4': [1, 2, 0, 7, 8, 10, 12, 11, 13, 17, 16, 15],
   'cours_e.1': [18, 0],
   'courses.1': [0, 2, 1],
 }
@@ -78,7 +74,7 @@ function indexBlock(block: Block, b: number) {
   const label = (i: number) => <span data-copy={b + '.' + i}>{text[i]}</span>
   return { ...block, b, text, hook, label }
 }
-type RecordBlock = ReturnType<typeof indexBlock>
+export type RecordBlock = ReturnType<typeof indexBlock>
 type Row = {
   i: number
   items: ReactNode[]
@@ -299,9 +295,6 @@ export function InternalPage({ page }: { page: Page }) {
   }, [fragment, key, mobile])
   function link(href: string, children: ReactNode, className = '') {
     let local = href.replace(/^##/, '#')
-    if (slug === 'corporate_clients') {
-      if (local === '#popup:myformexpress') local = '#popup:myformTestCorp'
-    }
     if (slug === 'cours_e' && local === '#rec798187268')
       local = '/podrobnee#rec798187268'
     if (slug === 'page114859546.html' && local === '#rec1054329181')
@@ -421,29 +414,6 @@ export function InternalPage({ page }: { page: Page }) {
         rows = rows.filter((row) => row !== right)
       }
     }
-    if (slug === 'corporate_clients') {
-      // A hard line break in a single Zero Block element does not start a new offer.
-      const groups: Record<number, number[][]> = {
-        1: [
-          [7, 8],
-          [11, 12],
-        ],
-        3: [[10, 11]],
-        4: [
-          [2, 3, 4, 5, 6],
-          [8, 9],
-          [13, 14],
-        ],
-      }
-      for (const [head, ...rest] of groups[b] ?? []) {
-        const firstLine = rows.find((row) => row.i === head)!
-        for (const idx of rest) {
-          const continuation = rows.find((row) => row.i === idx)!
-          firstLine.items.push(<br key={'br' + idx} />, ...continuation.items)
-        }
-        rows = rows.filter((row) => !rest.includes(row.i))
-      }
-    }
     const offers =
       slug === 'cours_e' && b === 2
         ? intensive
@@ -521,11 +491,6 @@ export function InternalPage({ page }: { page: Page }) {
           ].includes(text[row.i])) ||
           (['podrobnee', 'courses', 'old'].includes(slug) &&
             text[row.i] === 'Отзывы') ||
-          (slug === 'corporate_clients' &&
-            ((b === 1 && [7, 9].includes(row.i)) ||
-              (b === 2 && row.i === 1) ||
-              (b === 3 && [0, 5, 10].includes(row.i)) ||
-              (b === 4 && [1, 8, 13].includes(row.i)))) ||
           (slug === 'cours_e' && b === 1 && row.i === 18))
       )
         return <h2 key={row.i}>{content}</h2>
@@ -576,13 +541,7 @@ export function InternalPage({ page }: { page: Page }) {
           'sourceSection' +
           (portrait
             ? ' withPortrait'
-            : r === first &&
-                [
-                  'corporate_clients',
-                  'podrobnee',
-                  'courses',
-                  'cours_e',
-                ].includes(slug)
+            : r === first && ['podrobnee', 'courses', 'cours_e'].includes(slug)
               ? ' sourceIntro'
               : '')
         }
@@ -642,18 +601,29 @@ export function InternalPage({ page }: { page: Page }) {
         </Modal>
       )}
       <main className="sourcePage">
-        <div className="ink">
-          <div className="wrap">
-            <Link to="/" aria-label="Главная">
-              <House />
-            </Link>
-            <h1>{first.label(title)}</h1>
-          </div>
-        </div>
-        {legal ? (
-          <LegalDocument record={first} slug={slug} mobile={mobile} />
+        {slug === 'corporate_clients' ? (
+          <CorporatePage
+            records={records}
+            contacts={icons(
+              first.links.filter((href) => href.startsWith('https://')),
+            )}
+          />
         ) : (
-          <div className="wrap sourceBody">{records.map(section)}</div>
+          <>
+            <div className="ink">
+              <div className="wrap">
+                <Link to="/" aria-label="Главная">
+                  <House />
+                </Link>
+                <h1>{first.label(title)}</h1>
+              </div>
+            </div>
+            {legal ? (
+              <LegalDocument record={first} slug={slug} mobile={mobile} />
+            ) : (
+              <div className="wrap sourceBody">{records.map(section)}</div>
+            )}
+          </>
         )}
       </main>
       <footer className="ink">
