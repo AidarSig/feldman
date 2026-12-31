@@ -30,7 +30,7 @@ for (const m of media) {
   }
   if (
     m.kind === 'poster' ||
-    [28, 31, 32, 40, 58].includes(n) ||
+    [18, 21, 28, 31, 32, 40, 58].includes(n) ||
     m.kind === 'education' ||
     m.kind === 'logo' ||
     m.kind === 'portrait'
@@ -42,14 +42,23 @@ for (const m of media) {
     }
     const img = sharp(src).rotate()
     const w = Math.min(
-      m.kind === 'poster' ? 1920 : m.kind === 'logo' ? 520 : 1800,
+      n === 18
+        ? 1120
+        : m.kind === 'poster'
+          ? 1920
+          : m.kind === 'logo'
+            ? 520
+            : 1800,
       m.width,
     )
     for (const size of new Set([w, Math.min(w, 560)]))
       await img
         .clone()
         .resize(size)
-        .webp({ quality: m.kind === 'portrait' ? 94 : 89 })
+        .webp({
+          quality:
+            n === 18 ? 80 : n === 21 ? 82 : m.kind === 'portrait' ? 94 : 89,
+        })
         .toFile('public/images/' + name + (size === w ? '' : '-sm') + '.webp')
   }
 }
