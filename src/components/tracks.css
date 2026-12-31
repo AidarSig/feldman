@@ -1,7 +1,11 @@
 .directory .trackColumn {
   scroll-margin-top: 24px;
 }
+.directory > .mobile {
+  scroll-margin-top: 80px;
+}
 .directory .trackMore {
+  overflow-anchor: none;
   width: 100%;
   text-align: left;
 }

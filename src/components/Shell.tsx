@@ -100,7 +100,7 @@ function Contents() {
         {b === 42 && (
           <>
             <A className="btn amber" to={url(0, 1)}>
-              {t(0, 11)}
+              {t(b, 8)}
               <ArrowUpRight size={18} />
             </A>
             {contacts(b)}
@@ -114,7 +114,7 @@ function Contents() {
           ))}
         </nav>
         <div className="menuSide">
-          {action(b, 8, 11, 'btn amber')}
+          {b === 41 && action(b, 8, 11, 'btn amber')}
           {action(b, 9, 12, 'inlineLink')}
           {b === 41 && contacts(b)}
           <nav aria-label="Страницы">

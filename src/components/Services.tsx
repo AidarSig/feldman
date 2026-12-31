@@ -146,14 +146,16 @@ function Tracks() {
           aria-controls={id}
           aria-expanded={open}
           onClick={(event) => {
-            const column = event.currentTarget.closest('article')!
+            const target = event.currentTarget.closest(
+              phone ? '.mobile' : 'article',
+            )!
             setExpanded((values) =>
               values.map((value, j) => (i === j ? !value : value)),
             )
             if (open)
               requestAnimationFrame(() => {
-                if (column.getBoundingClientRect().top < 0)
-                  column.scrollIntoView({ block: 'start' })
+                if (target.getBoundingClientRect().top < (phone ? 80 : 0))
+                  target.scrollIntoView({ block: 'start' })
               })
           }}
         >
