@@ -104,46 +104,19 @@ function Cover() {
     </section>
   )
 }
-function Method() {
+function Intensive() {
   return (
-    <>
-      <section id="method" className="method">
-        <div className="wrap">
-          <h2>{t(1)}</h2>
+    <section className="teaser" id="intensive">
+      <div className="wrap feature">
+        <Photo n={31} alt="Павел в кресле во время записи" />
+        <div>
+          <div className="mono">{t(2)}</div>
+          <h2>{t(2, 4)}</h2>
+          <p>{t(2, 1)}</p>
+          {action(2, 3, 0)}
         </div>
-        <div className="methodSpread">
-          <div className="methodPortrait">
-            <Photo n={32} alt="Павел с очками в руках" />
-          </div>
-          <div className="methodEdge ink" />
-          <div className="read">
-            {prose(45, 0, 2)}
-            <Fold title={t(45, 2)} id={hook(45).slice(1)}>
-              {list(45, 3)}
-            </Fold>
-          </div>
-        </div>
-      </section>
-      <section className="teaser" id="intensive">
-        <div className="wrap feature">
-          <Photo n={31} alt="Павел в кресле во время записи" />
-          <div>
-            <div className="mono">{t(2)}</div>
-            <h2>{t(2, 4)}</h2>
-            <p>{t(2, 1)}</p>
-            {action(2, 3, 0)}
-            <a
-              className="archive"
-              href={url(2, 1)}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              {t(2, 2)} <ArrowUpRight size={16} />
-            </a>
-          </div>
-        </div>
-      </section>
-    </>
+      </div>
+    </section>
   )
 }
 function Cinema() {
@@ -151,9 +124,6 @@ function Cinema() {
   return (
     <section className="ink cinema" id="rec1054329181">
       <div className="wrap">
-        <div className="filmNote">
-          <a href={url(17, 0)}>{t(0, 15)}</a>
-        </div>
         <div id="playvideo" className="screen">
           {play ? (
             <video
@@ -190,37 +160,45 @@ function Cinema() {
 }
 function About() {
   return (
-    <>
-      <section className="wrap band split" id="obomne">
-        <figure className="stick aboutPic">
-          <Photo n={40} alt="Павел за чтением" />
-          <figcaption>
-            {t(14)}
-            <br />
-            {t(14, 1)}
-          </figcaption>
-          <div className="contacts">
-            <A to={url(14, 0)}>
-              {t(63, 5)} <ArrowUpRight size={16} />
-            </A>
-            <A to={url(14, 1)}>
-              {t(63, 6)} <ArrowUpRight size={16} />
-            </A>
-          </div>
-        </figure>
-        <div className="read">
-          <h2>{t(14, 2)}</h2>
-          {prose(14, 3, 7)}
-          <p>
-            {t(14, 7)}
-            <br />
-            {t(14, 8)}
-          </p>
-          <Fold title={t(50)} id={hook(50).slice(1)}>
-            {prose(50, 1)}
-          </Fold>
+    <section className="wrap band split" id="obomne">
+      <h2>{t(14, 2)}</h2>
+      <figure className="stick aboutPic">
+        <Photo n={40} alt="Павел за чтением" />
+        <figcaption>
+          {t(14)}
+          <br />
+          {t(14, 1)}
+        </figcaption>
+        <div className="contacts">
+          <A to={url(14, 0)}>
+            {t(63, 5)} <ArrowUpRight size={16} />
+          </A>
+          <A to={url(14, 1)}>
+            {t(63, 6)} <ArrowUpRight size={16} />
+          </A>
         </div>
-      </section>
+      </figure>
+      <div className="read">
+        {prose(14, 3, 7)}
+        <p>
+          {t(14, 7)}
+          <br />
+          {t(14, 8)}
+        </p>
+        <Fold
+          title="Читать подробнее"
+          expandedTitle="Свернуть"
+          id={hook(50).slice(1)}
+        >
+          {prose(50, 1)}
+        </Fold>
+      </div>
+    </section>
+  )
+}
+function Qualifications() {
+  return (
+    <>
       <section id="experience">
         <div className="wrap band split experience">
           <h2>{t(18)}</h2>
@@ -276,7 +254,12 @@ function Education() {
         if (Math.abs(d) > 55) change(Math.sign(d))
       }}
     >
-      <Photo key={i} n={47 + i} alt={'Документ об образовании ' + (i + 1)} wide />
+      <Photo
+        key={i}
+        n={47 + i}
+        alt={'Документ об образовании ' + (i + 1)}
+        wide
+      />
     </div>
   )
   return (
@@ -346,7 +329,7 @@ function Courses() {
         <div className="wrap band split program">
           <div className="stick">
             <h2>
-              <A to={url(25, 0)}>{t(25)}</A>
+              <A to={url(25, 1)}>{t(25)}</A>
             </h2>
             {action(25, 4, 1, 'btn')}
           </div>
@@ -394,10 +377,11 @@ export function Home() {
   return (
     <main>
       <Cover />
-      <Method />
+      <About />
+      <Intensive />
       <Cinema />
       <Services />
-      <About />
+      <Qualifications />
       <Courses />
       <Reviews />
       <Press />

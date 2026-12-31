@@ -108,7 +108,6 @@ function Ledger() {
                         <br />
                         {t(5, 1)}
                       </p>
-                      {prose(45, 0, 1)}
                     </>
                   ) : i === 3 ? (
                     prose(8, 0, 3)

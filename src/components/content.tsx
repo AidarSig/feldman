@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Plus, ArrowUpRight } from 'lucide-react'
-import type { ReactNode } from 'react'
+import { useState, type ReactNode } from 'react'
 import home from '../generated/content.json'
 const { media } = home
 
@@ -38,7 +38,13 @@ export function A({
   className?: string
   label?: string
 }) {
-  const path = to.replace(/^https:\/\/f-p\.su\//, '/')
+  const path = to
+    .replace(/^https?:\/\/(?:www\.)?f-p\.su(?=\/|$)\/?/i, '/')
+    .replace(/^https?:\/\/project6603890\.tilda\.ws\/?$/, '/')
+    .replace(
+      /^https?:\/\/(?:daylapy\.tilda\.ws\/page32099841|project6603890\.tilda\.ws\/page33049738)\.html$/,
+      '/courses',
+    )
   const props = { 'data-source': to, 'aria-label': label, className, children }
   if (path.startsWith('/') || path.startsWith('#'))
     return <Link {...props} to={path.startsWith('#') ? '/' + path : path} />
@@ -54,30 +60,24 @@ export function action(b: number, i: number, l: number, style = 'btn') {
 }
 export function Fold({
   title,
+  expandedTitle,
   children,
   id,
 }: {
   title: ReactNode
+  expandedTitle?: string
   children: ReactNode
   id?: string
 }) {
+  const [open, setOpen] = useState(false)
   return (
-    <details id={id} className="fold">
-      <summary>
-        {id ? (
-          <a
-            href={'#' + id}
-            onClick={(e) => {
-              e.preventDefault()
-              const el = e.currentTarget.closest('details')!
-              el.open = !el.open
-            }}
-          >
-            {title}
-          </a>
-        ) : (
-          title
-        )}
+    <details
+      id={id}
+      className="fold"
+      onToggle={(event) => setOpen(event.currentTarget.open)}
+    >
+      <summary data-disclosure={id}>
+        {open && expandedTitle ? expandedTitle : title}
         <Plus size={21} />
       </summary>
       <div>{children}</div>
@@ -124,5 +124,17 @@ export function Photo({
           : undefined
       }
     />
+  )
+}
+
+export function LegalLinks() {
+  return (
+    <nav className="legalLinks" aria-label="Документы">
+      {[7, 8, 9].map((i) => (
+        <A key={i} to={url(40, i)}>
+          {copy[40][i]}
+        </A>
+      ))}
+    </nav>
   )
 }

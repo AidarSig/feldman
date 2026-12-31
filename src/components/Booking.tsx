@@ -17,7 +17,8 @@ function phone(value: string) {
 }
 const endpoint =
   import.meta.env.VITE_BOOKING_URL ||
-  document.querySelector<HTMLMetaElement>('meta[name=booking-url]')?.content
+  (typeof document !== 'undefined' &&
+    document.querySelector<HTMLMetaElement>('meta[name=booking-url]')?.content)
 interface BookingProps {
   b: number
   close: () => void
@@ -181,15 +182,31 @@ export function Booking({
               required
             />
             <span>
-              {c(consent)}
-              {send - offset > consent + 1 && (
+              {send - offset > consent + 1 ? (
                 <>
+                  {c(consent)}
                   {legal(-3, 1)}
                   {c(consent + 2)}
                   {legal(-2, 3)}
                   {c(consent + 4)}
                   {legal(-1, 5)}
                 </>
+              ) : (
+                <span data-copy={b + '.' + (offset + consent)}>
+                  {values[offset + consent]
+                    .split(
+                      /(обработку персональных данных|политикой конфиденциальности)/u,
+                    )
+                    .map((part, i) =>
+                      i === 1 || i === 3 ? (
+                        <A key={i} to={i === 1 ? '/agreement' : '/privacy'}>
+                          {part}
+                        </A>
+                      ) : (
+                        part
+                      ),
+                    )}
+                </span>
               )}
             </span>
           </label>

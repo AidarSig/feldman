@@ -10,9 +10,10 @@ import {
   MessageCircle,
   Camera,
   Link2,
+  List,
 } from 'lucide-react'
 import type { Block, Page } from '../data/site'
-import { A } from './content'
+import { A, LegalLinks, Photo } from './content'
 import { Booking } from './Booking'
 import { Modal } from './Modal'
 import { StudioCredit } from './StudioCredit'
@@ -47,7 +48,9 @@ const readingOrder: Record<string, number[]> = {
   'courses.3': [0, 3, 2, 1, 9, 10, 12, 13, 11, 4, 5, 6, 7, 8],
 }
 function indexBlock(block: Block, b: number) {
-  const text = block.parts.flatMap((p) => (p.text?.trim() ? [p.text] : []))
+  const text = block.parts.flatMap((p) =>
+    p.text && /\S/u.test(p.text) ? [p.text] : [],
+  )
   const hook = block.parts.find((p) => p.attrs?.['data-tooltip-hook'])?.attrs?.[
     'data-tooltip-hook'
   ]
@@ -78,7 +81,7 @@ function paragraphs(block: RecordBlock) {
       }
       continue
     }
-    if (!text.trim()) {
+    if (!/\S/u.test(text)) {
       if (line && line.element === element) line.items.push(text)
       continue
     }
@@ -95,10 +98,11 @@ function paragraphs(block: RecordBlock) {
         element,
         list: list || tag === 'li',
         bold: tag === 'strong',
-        href: element
-          ? block.parts.find((p) => p.element === element && p.attrs?.href)
-              ?.attrs?.href
-          : undefined,
+        href:
+          element && block.type === '396'
+            ? block.parts.find((p) => p.element === element && p.attrs?.href)
+                ?.attrs?.href
+            : undefined,
       }
       rows.push(line)
       list = false
@@ -119,6 +123,96 @@ function paragraphs(block: RecordBlock) {
   return rows
 }
 
+function useMobileLayout() {
+  const query = '(max-width: 760px)'
+  const [mobile, setMobile] = useState(
+    () => typeof window !== 'undefined' && window.matchMedia(query).matches,
+  )
+  useEffect(() => {
+    const media = window.matchMedia(query)
+    const update = () => setMobile(media.matches)
+    media.addEventListener('change', update)
+    return () => media.removeEventListener('change', update)
+  }, [])
+  return mobile
+}
+
+// Tilda publishes the desktop and phone blocks side by side, with the
+// same hook. Only one variant should own an anchor on a given screen.
+function published(records: RecordBlock[], mobile: boolean) {
+  const bio = records.find((r) => r.links.includes('#open'))
+  const targets = new Set(records.flatMap((r) => r.links))
+  return records.filter((r) => {
+    if (bio && r.b >= bio.b && r.b <= bio.b + 6)
+      return mobile ? r.b >= bio.b + 3 : r.b < bio.b + 3
+    if (r.type !== '390') return true
+    if (!r.hook || !targets.has(r.hook)) return false
+    const variants = records.filter((other) => other.hook === r.hook)
+    return r === variants[mobile ? variants.length - 1 : 0]
+  })
+}
+
+function LegalDocument({
+  record,
+  slug,
+  mobile,
+}: {
+  record: RecordBlock
+  slug: string
+  mobile: boolean
+}) {
+  const isHeading = (text: string) =>
+    slug !== 'agreement' && /^\d+\.\s/u.test(text)
+  const sections = record.text.flatMap((text, i) =>
+    isHeading(text) ? [i] : [],
+  )
+  const toc = (
+    <nav aria-label="Разделы документа">
+      {sections.map((i) => (
+        <Link key={i} to={'#section-' + i}>
+          {record.text[i]}
+        </Link>
+      ))}
+    </nav>
+  )
+  return (
+    <div className={'wrap legalBody ' + slug}>
+      {sections.length > 0 && (
+        <aside>
+          {mobile ? (
+            <details>
+              <summary>
+                <List size={20} />
+                Содержание
+                <Plus size={20} />
+              </summary>
+              {toc}
+            </details>
+          ) : (
+            toc
+          )}
+        </aside>
+      )}
+      <article>
+        {record.text.map((line, i) => {
+          if (!i) return null
+          if (isHeading(line))
+            return (
+              <h2 key={i} id={'section-' + i}>
+                {record.label(i)}
+              </h2>
+            )
+          return (
+            <p key={i} className={line.startsWith('— ') ? 'clause' : undefined}>
+              {record.label(i)}
+            </p>
+          )
+        })}
+      </article>
+    </div>
+  )
+}
+
 export function InternalPage({ page }: { page: Page }) {
   const { hash, key } = useLocation()
   const navigate = useNavigate()
@@ -126,42 +220,55 @@ export function InternalPage({ page }: { page: Page }) {
   const [cookie, showCookie] = useState(
     () => localStorage.getItem('cookie') !== 'ok',
   )
-  const records = page.blocks.slice(1).map(indexBlock)
+  const mobile = useMobileLayout()
+  const records = published(page.blocks.slice(1).map(indexBlock), mobile)
   const slug = new URL(page.url).pathname.slice(1)
   const first = records.find((r) => r.text.length)!
   const title = titles[slug] ?? 0
+  const legal = first.type === '106'
+  const footer = records.find((r) => r.type === '981')
   const menus = records.filter((r) => r.type === '450')
   const forms = records.filter((r) => r.type === '702')
   const bill = records.find((r) => r.type === '782')
   const anchors = records.filter((r) => r.type === '215')
   const legacy = anchors.length === legacyAnchors.length
-  const form = forms.find((r) => r.hook === decodeURI(hash))
+  let fragment = hash
+  try {
+    fragment = decodeURI(hash)
+  } catch {
+    // Invalid escapes in a pasted fragment must not break the page.
+  }
+  const form = forms.find((r) => r.hook === fragment)
   const closing = () =>
     navigate('/' + slug, { replace: true, state: { keepScroll: true } })
   useEffect(() => {
     setMenu(false)
-    if (!hash) return
-    const target = document.getElementById(decodeURI(hash.slice(1)))
+    if (!fragment) return
+    const target = document.getElementById(fragment.slice(1))
     if (target instanceof HTMLDetailsElement) target.open = true
     target?.scrollIntoView()
-  }, [hash, key])
+  }, [fragment, key, mobile])
   function link(href: string, children: ReactNode, className = '') {
-    const local = href.replace(/^##/, '#')
+    let local = href.replace(/^##/, '#')
+    if (slug === 'corporate_clients') {
+      if (local === '#popup:myformexpress') local = '#popup:myformTestCorp'
+      if (local === '#popup:infoblock') local = '#popup:infoblock356'
+    }
+    if (slug === 'cours_e' && local === '#rec798187268')
+      local = '/podrobnee#rec798187268'
+    if (slug === 'page114859546.html' && local === '#rec1054329181')
+      local = '#playvideo'
     if (
       local.startsWith('#') &&
-      ((legacy && legacyAnchors.includes(local.slice(1))) ||
+      (local === '#open' ||
+        local === '#open1' ||
+        (legacy && legacyAnchors.includes(local.slice(1))) ||
         records.some((r) => r.hook === local || '#' + r.id === local))
     )
       return (
         <Link to={local} data-source={href} className={className}>
           {children}
         </Link>
-      )
-    if (local.startsWith('#open'))
-      return (
-        <a href={page.url + local} className={className}>
-          {children}
-        </a>
       )
     return (
       <A to={local} className={className}>
@@ -204,7 +311,8 @@ export function InternalPage({ page }: { page: Page }) {
   function navigation(r: RecordBlock) {
     const split =
       r.type === '450'
-        ? r.parts.filter((p) => p.tag === 'a' && p.text?.trim()).length
+        ? r.parts.filter((p) => p.tag === 'a' && p.text && /\S/u.test(p.text))
+            .length
         : r.text.length
     return (
       <nav className="sourceNav">
@@ -226,32 +334,28 @@ export function InternalPage({ page }: { page: Page }) {
     const { b, hook, type, id, label, text } = r
     if (type === '450' || type === '981' || type === '886' || type === '782')
       return null
-    if (type === '702') {
-      if (!hook || records.some((other) => other.links.includes(hook)))
-        return null
+    if (type === '702') return null
+    if (type === '331' && hook === '#playvideo')
       return (
-        <div key={id} className="sourceSection">
-          {link(
-            hook,
-            label(
-              text[0].startsWith('Спасибо!')
-                ? text.findIndex((v) => v.startsWith('Отправить'))
-                : 0,
-            ),
-            'btn',
-          )}
-        </div>
+        <section key={id} id="playvideo" className="sourceSection">
+          <video
+            controls
+            playsInline
+            preload="none"
+            poster={import.meta.env.BASE_URL + 'images/poster.webp'}
+            src={import.meta.env.BASE_URL + 'rutube.mp4'}
+          />
+        </section>
       )
-    }
     if (legacy && type === '215')
       return <div key={id} id={legacyAnchors[anchors.indexOf(r)]} />
-    if (!text.length)
-      return (
-        <div key={id} id={id}>
-          {icons(r.links)}
-        </div>
-      )
+    if (!text.length) return null
     let rows = paragraphs(r)
+    if (legacy && b === 1)
+      rows = rows.filter((row) => text[row.i] !== 'отношений')
+    if (slug === 'page114859546.html' && b === 0)
+      rows = rows.filter((row) => row.i !== 12)
+    if (legacy && r.links.includes('#open')) rows = [...rows.slice(1), rows[0]]
     const order =
       readingOrder[slug + '.' + b] ??
       (slug === 'podrobnee' ? readingOrder['courses.' + (b - 1)] : undefined)
@@ -285,7 +389,17 @@ export function InternalPage({ page }: { page: Page }) {
           </ul>
         )
       if (
-        (row.bold && type === '106') ||
+        (legacy &&
+          [
+            'Обо мне ',
+            'Отзывы',
+            'СТАТЬИ',
+            'Диплом Специалиста',
+            'Дипломированный специалист',
+            'Курс по психологии отношений',
+          ].includes(text[row.i])) ||
+        (['podrobnee', 'courses', 'old'].includes(slug) &&
+          text[row.i] === 'Отзывы') ||
         (slug === 'corporate_clients' &&
           ((b === 1 && [7, 9].includes(row.i)) ||
             (b === 2 && row.i === 1) ||
@@ -301,13 +415,8 @@ export function InternalPage({ page }: { page: Page }) {
       return <p key={row.i}>{content}</p>
     }
     if (type === '390' && hook) {
-      const duplicate = records.find((other) => other.hook === hook) !== r
       return (
-        <details
-          key={id}
-          className="sourceFold"
-          id={duplicate ? id : hook.slice(1)}
-        >
+        <details key={id} className="sourceFold" id={hook.slice(1)}>
           <summary>
             {rows[0].items}
             <Plus size={22} />
@@ -316,11 +425,47 @@ export function InternalPage({ page }: { page: Page }) {
         </details>
       )
     }
-    const links = r.links.filter((l) => !rows.some((row) => row.href === l))
+    const bio = records.find(
+      (other) =>
+        other.b === b - (mobile ? 2 : 1) &&
+        other.links.includes(mobile ? '#open1' : '#open'),
+    )
+    if (bio)
+      return (
+        <section
+          key={id}
+          id={mobile ? 'open1' : 'open'}
+          className="sourceSection"
+        >
+          {rows.map(renderRow)}
+        </section>
+      )
+    const links = [...new Set(r.links)].filter(
+      (l) =>
+        !rows.some((row) => row.href === l) &&
+        !l.startsWith('https://dl.dropbox.com/') &&
+        !l.includes('daylapy.tilda.ws') &&
+        l !== '#popup:infoblock' &&
+        l !== 'http://f-p.su',
+    )
+    const portrait =
+      r === first && (legacy || slug === 'old' || slug === 'spasibo')
     return (
-      <section key={id} id={id} className="sourceSection">
-        {rows.filter((row) => r !== first || row.i !== title).map(renderRow)}
-        {icons(links)}
+      <section
+        key={id}
+        id={id}
+        className={'sourceSection' + (portrait ? ' withPortrait' : '')}
+      >
+        {portrait && (
+          <Photo n={slug === 'old' ? 76 : 28} alt="Павел Фельдман" />
+        )}
+        {legacy && text[0] === 'Диплом Специалиста' && (
+          <Photo n={88} alt={text[0]} />
+        )}
+        <div>
+          {rows.filter((row) => r !== first || row.i !== title).map(renderRow)}
+          {icons(links)}
+        </div>
       </section>
     )
   }
@@ -359,6 +504,7 @@ export function InternalPage({ page }: { page: Page }) {
                 {navigation(r)}
               </div>
             ))}
+            <LegalLinks />
           </div>
         </Modal>
       )}
@@ -371,15 +517,16 @@ export function InternalPage({ page }: { page: Page }) {
             <h1>{first.label(title)}</h1>
           </div>
         </div>
-        <div className="wrap sourceBody">{records.map(section)}</div>
+        {legal ? (
+          <LegalDocument record={first} slug={slug} mobile={mobile} />
+        ) : (
+          <div className="wrap sourceBody">{records.map(section)}</div>
+        )}
       </main>
       <footer className="ink">
         <div className="wrap">
-          {records
-            .filter((r) => r.type === '981')
-            .map((r) => (
-              <div key={r.id}>{navigation(r)}</div>
-            ))}
+          {footer && navigation(footer)}
+          {!footer?.links.includes('/privacy') && <LegalLinks />}
           {cookie &&
             records
               .filter((r) => r.type === '886')
@@ -423,7 +570,10 @@ export function InternalPage({ page }: { page: Page }) {
                   .map(
                     (p) =>
                       r.parts.find(
-                        (q) => q.element === p.element && q.text?.trim(),
+                        (q) =>
+                          q.element === p.element &&
+                          q.text &&
+                          /\S/u.test(q.text),
                       )?.text,
                   ),
               )

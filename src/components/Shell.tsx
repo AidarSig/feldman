@@ -4,19 +4,25 @@ import { lazy, Suspense, useEffect, useState } from 'react'
 import { useLocation, useNavigate, Route, Routes } from 'react-router-dom'
 import { ArrowUp, ArrowUpRight } from 'lucide-react'
 import { StudioCredit } from './StudioCredit'
-import { A, action, t, url, copy, range, hook } from './content'
+import { A, action, t, url, copy, range, hook, LegalLinks } from './content'
 import data from '../generated/content.json'
 const Booking = lazy(() =>
   import('./Booking').then((m) => ({ default: m.Booking })),
 )
 import { Home } from './Home'
-import { pages, type Route as SitePath } from '../data/site'
+import type { Page as DocumentPage } from '../data/site'
+
+// The home page uses the publication copy, never the complete Tilda archive.
+const internalData = import.meta.glob<DocumentPage>(
+  ['../data/*.json', '!../data/home.json', '!../data/media.json'],
+  { import: 'default' },
+)
 
 const inside = data.routes.map(({ path }) => {
   const Page = lazy(async () => {
     const [{ InternalPage }, page] = await Promise.all([
       import('./InternalPage'),
-      pages[path as SitePath](),
+      internalData[`../data${path}.json`](),
     ])
     return { default: () => <InternalPage page={page} /> }
   })
@@ -33,9 +39,16 @@ const inside = data.routes.map(({ path }) => {
   )
 })
 
+const homeTitle =
+  document.querySelector('meta[name="home-title"]')?.getAttribute('content') ??
+  document.title
 function ScrollToTop() {
   const { pathname, hash, key, state } = useLocation()
   useEffect(() => {
+    const route = data.routes.find(
+      (route) => route.path === pathname.replace(/\/$/, ''),
+    )
+    document.title = route?.title ?? homeTitle
     if (state?.keepScroll) return
     if (!hash) {
       window.scrollTo(0, 0)
@@ -105,6 +118,7 @@ function Contents() {
           <nav aria-label="Страницы">
             <A to={url(b, 7)}>{t(b, 7)}</A>
           </nav>
+          <LegalLinks />
         </div>
       </div>
     )
@@ -218,6 +232,15 @@ export function Shell() {
           }
         />
         {inside}
+        <Route
+          path="*"
+          element={
+            <main className="wrap band">
+              <h1>404</h1>
+              <A to="/">{t(40)}</A>
+            </main>
+          }
+        />
       </Routes>
       {pathname === '/' && form !== undefined && (
         <Suspense fallback={null}>
