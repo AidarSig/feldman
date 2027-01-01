@@ -89,6 +89,12 @@ try {
         expected.get('7.9'),
       )
       await expect(p.locator('.program .programArt')).toBeVisible()
+      const orders = p.locator('.entry .btn')
+      expect(await orders.allTextContents()).toEqual(
+        Array(5).fill(expected.get('7.1')),
+      )
+      await expect(orders.last()).toHaveAttribute('data-source', raw[12].links[0])
+      await expect(p.locator('#express .btn')).toHaveText(expected.get('12.0'))
       const lead = p.locator('.ledgerIntro p').nth(2)
       expect(await lead.textContent()).toBe(
         expected.get('5.4') + expected.get('5.5'),
@@ -168,6 +174,20 @@ try {
       })
       await p.waitForTimeout(300)
       await check()
+      const layout = await p.locator('.program').evaluate((program) => {
+        const box = (selector) => program.querySelector(selector).getBoundingClientRect()
+        return {
+          action: box('.btn').top,
+          details: box('summary').top,
+          descriptionEnd: box('.read').bottom,
+        }
+      })
+      if (mobile) {
+        expect(layout.action).toBeGreaterThan(layout.descriptionEnd)
+        expect(layout.details).toBeGreaterThan(layout.action)
+      } else {
+        expect(Math.abs(layout.action - layout.details)).toBeLessThanOrEqual(1)
+      }
       const path = dir + '/' + name + '.png'
       await p.screenshot({ path, fullPage: true, animations: 'disabled' })
       fs.copyFileSync(path, dir + '/full-' + name + '.png')
