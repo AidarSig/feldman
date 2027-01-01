@@ -1,19 +1,27 @@
 import { useEffect, useState } from 'react'
 import { useLocation } from 'react-router-dom'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
-import { Plus, List, MessagesSquare, ClipboardList, Clock } from 'lucide-react'
-import { action, t, copy, list, prose, url, hook } from './content'
+import {
+  ArrowUpRight,
+  Minus,
+  Plus,
+  List,
+  MessagesSquare,
+  ClipboardList,
+  Clock,
+} from 'lucide-react'
+import { A, action, t, copy, list, prose, url, hook } from './content'
 import './tracks.css'
 
 const groups = [List, MessagesSquare, ClipboardList, Clock]
 const labels = ['Все услуги', copy[5][3], copy[8][3], copy[52][0]]
 const rows = [
-  [7, 0, 2, 1, 0, 1],
-  [7, 3, 5, 4, 1, 1],
-  [7, 7, 9, 8, 2, 1],
-  [8, 3, 4, 5, 0, 2],
-  [52, 0, 1, 0, 0, 3],
-]
+  [7, 0, 2, t(7, 1), url(7, 0), 1],
+  [7, 3, 5, t(7, 4), url(7, 1), 1],
+  [7, 7, 9, t(7, 8), url(7, 2), 1],
+  [8, 3, 4, t(8, 5), url(8, 0), 2],
+  [52, 0, 1, t(7, 1), url(12, 0), 3],
+] as const
 function Ledger() {
   const [group, select] = useState(0)
   const [open, setOpen] = useState(-1)
@@ -66,29 +74,37 @@ function Ledger() {
           hidden={group !== 0 && group !== cat}
           className="entry"
         >
-          <div>
-            <span className="mono" aria-hidden="true">
-              <Clock size={16} />
-            </span>
+          <div className="entryRow">
             <h3>
               <button
+                type="button"
+                aria-controls={open === i ? 'service-' + i : undefined}
                 aria-expanded={open === i}
                 onClick={() => setOpen(open === i ? -1 : i)}
               >
+                <span className="entryToggle" aria-hidden="true">
+                  {open === i ? <Minus /> : <Plus />}
+                </span>
                 {t(b, name)}
-                <Plus size={19} />
               </button>
             </h3>
             <div className="price">{t(b, price)}</div>
-            {action(i === 4 ? 12 : b, button, link, 'btn outline')}
+            <A to={link} className="btn outline">
+              {button}
+              <ArrowUpRight size={18} />
+            </A>
           </div>
           <AnimatePresence>
             {open === i && (
               <motion.div
+                id={'service-' + i}
                 initial={{ height: 0 }}
                 animate={{ height: 'auto' }}
                 exit={{ height: 0 }}
-                transition={{ duration: reduce ? 0 : 0.24 }}
+                transition={{
+                  duration: reduce ? 0 : 0.24,
+                  ease: [0.22, 1, 0.36, 1],
+                }}
               >
                 <div className="read">
                   {i < 3 ? (
