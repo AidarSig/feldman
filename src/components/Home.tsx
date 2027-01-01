@@ -328,15 +328,17 @@ function Courses() {
       </div>
       <div className="syllabus">
         <div className="wrap band split program">
-          <div className="stick">
-            <h2>
-              <A to={url(25, 1)}>{t(25)}</A>
-            </h2>
-            <ProgramArt scene="dialogue" />
-            {action(25, 4, 1, 'btn')}
+          <div className="programLead stick">
+            <div className="programIntro">
+              <h2>
+                <A to={url(25, 1)}>{t(25)}</A>
+              </h2>
+              <ProgramArt scene="dialogue" />
+            </div>
+            {action(25, 4, 1)}
           </div>
+          <div className="read">{prose(25, 1, 4)}</div>
           <div className="read">
-            {prose(25, 1, 4)}
             <Fold title={t(25, 5)} id={hook(51).slice(1)}>
               <h3>{t(51)}</h3>
               {prose(51, 1, 7)}
